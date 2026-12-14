@@ -1,0 +1,5 @@
+[
+ {"speaker":"Base","text":"Follow the ridge. Collect six signals.","sound":"start"},
+ {"speaker":"Base","text":"Halfway there. Keep flying.","sound":"half"},
+ {"speaker":"Base","text":"All signals received. Welcome home.","sound":"end"}
+]

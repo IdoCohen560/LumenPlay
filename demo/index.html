@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; img-src 'self' blob:; object-src 'none'; base-uri 'none'"
+  />
+  <title>Night Relay · LumenPlay</title
+  ><link rel="stylesheet" href="style.css" />
+  <main>
+    <header>
+      <strong>◈ &nbsp; LUMENPLAY</strong><span>FLIGHT &nbsp; / &nbsp; 01</span>
+    </header>
+    <section>
+      <canvas
+        tabindex="0"
+        aria-label="Flight game. Move with arrow keys or touch."
+      ></canvas>
+      <div id="title">
+        <small>THE ALPINE ROUTE</small>
+        <h1>Night Relay</h1>
+        <button id="start" disabled>Loading…</button>
+      </div>
+      <b hidden id="score"></b>
+    </section>
+    <footer>
+      <span>↑ ↓ &nbsp; Fly with arrows or touch</span
+      ><button disabled id="pause">Pause</button
+      ><button disabled id="sound">Mute</button>
+    </footer>
+    <p role="status"></p>
+    <aside role="alert"></aside>
+  </main>
+  <script type="module" src="game.js"></script>
+</html>

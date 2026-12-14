@@ -1,0 +1,30 @@
+{
+  "name": "lumenplay",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "assets": "python3 assets.py",
+    "dev": "npm run build && node server.mjs",
+    "test": "npm run build && node --test tests/*.mjs",
+    "create": "npm run build && node create.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.59.1",
+    "prettier": "3.6.2",
+    "three": "0.185.1",
+    "typescript": "5.9.3"
+  },
+  "license": "MIT",
+  "description": "Composable TypeScript game runtime for Canvas, WebGL and custom renderers"
+}

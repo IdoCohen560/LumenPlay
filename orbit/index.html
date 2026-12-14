@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; object-src 'none'; base-uri 'none'"
+  />
+  <title>Orbital · LumenPlay</title>
+  <link rel="stylesheet" href="../demo/style.css" />
+  <main>
+    <header>
+      <strong>◈ &nbsp; ORBITAL</strong><span id="stats">WEBGL 2</span>
+    </header>
+    <canvas tabindex="0" aria-label="Steer through glowing rings"></canvas>
+    <footer>
+      <span>← → &nbsp; Steer or drag through the rings</span
+      ><button>Launch</button>
+    </footer>
+    <p role="status"></p>
+    <aside role="alert"></aside>
+  </main>
+  <script type="module" src="game.js"></script>
+</html>
