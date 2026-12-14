@@ -63,7 +63,8 @@ test("collision pairs and quality recovery", () => {
   ]);
   assert.equal(items[0].x, 9);
   const budget = performanceBudget();
-  for (let i = 0; i < 100; i++) budget.sample(0.1);
+  for (const fps of [10, 15, 20, 25, 30])
+    for (let i = 0; i < fps; i++) budget.sample(1 / fps);
   assert.equal(budget.scale, 0.5);
   for (let i = 0; i < 1100; i++) budget.sample(1 / 60);
   assert.equal(budget.scale, 1);
@@ -111,4 +112,58 @@ test("Orbital renders, scores, pauses and accepts keyboard input", async (t) => 
     document.querySelector("p").textContent.endsWith("· 0"),
   );
   assert.deepEqual(errors, []);
+});
+
+test("PERF02 adaptive sweep agrees with pair oracle across layouts and movement", () => {
+  const rand = random(109);
+  const sweep = collisions();
+  for (const mode of ["column", "row", "same", "mixed", "cluster", "sparse"]) {
+    const boxes = Array.from({ length: 100 }, (_, id) => ({
+      id,
+      x: mode === "same" || mode === "column" ? 1 : rand() * 100,
+      y: mode === "same" || mode === "row" ? 1 : rand() * 100,
+      w: mode === "mixed" ? 1 + rand() * 60 : mode === "cluster" ? 30 : 1,
+      h: mode === "mixed" ? 1 + rand() * 60 : mode === "cluster" ? 30 : 1,
+    }));
+    for (let frame = 0; frame < 3; frame++) {
+      const expected = [],
+        actual = [];
+      for (const a of boxes)
+        for (const b of boxes)
+          if (
+            a.id < b.id &&
+            Math.min(a.x + a.w, b.x + b.w) > Math.max(a.x, b.x) &&
+            Math.min(a.y + a.h, b.y + b.h) > Math.max(a.y, b.y)
+          )
+            expected.push(a.id * 100 + b.id);
+      sweep(boxes, (a, b) =>
+        actual.push(Math.min(a.id, b.id) * 100 + Math.max(a.id, b.id)),
+      );
+      assert.deepEqual(
+        actual.sort((a, b) => a - b),
+        expected,
+      );
+      boxes.forEach((box, i) => {
+        assert.equal(box.id, i);
+        box.x += rand();
+        box.y -= rand();
+      });
+    }
+  }
+});
+test("PERF03 backs out ineffective cuts and retains beneficial scaling", () => {
+  function feed(b, hz, seconds) {
+    for (let i = 0; i < hz * seconds; i++) b.sample(1 / hz);
+  }
+  for (const hz of [30, 50]) {
+    const b = performanceBudget();
+    feed(b, hz, 10);
+    assert.equal(b.scale, 1);
+  }
+  const b = performanceBudget();
+  feed(b, 40, 1);
+  feed(b, 55, 4);
+  assert.ok(b.scale < 1);
+  feed(b, 60, 20);
+  assert.equal(b.scale, 1);
 });

@@ -1,0 +1,10 @@
+# Navigation and local session checks · 2026-12-12
+
+Build and run `node --test tests/navigation.mjs tests/network.mjs`. See [navigation](../../agents.md) and [multiplayer](../../network.md) for recipes, constraints and integration.
+
+- AI01. [Navigation tests](../../../tests/navigation.mjs) compared reachability against a separate flood fill across 100 seeded maps and walked the returned segments to check wall clearance. Moving an obstacle between two passages switched the route. Closing both returned unreachable. Pending and completed jobs were invalidated, and an aborted signal stopped a pending query. The search includes reconstruction in its step budget.
+- AI02. A sound started investigation, a gate change cancelled the route and a visible target interrupted investigation. Expiration of memory led to return. A two-node budget stopped evaluation without moving. Cycle and unsupported-action fixtures failed validation. All 32 Chromium samples from the static inspector matched the terminal trace.
+- NET01. [Network tests](../../../tests/network.mjs) joined two separate Chromium pages through actual loopback WebSockets. Both predicted before the server advanced. Reconnection restored the first player's position and advanced its next acknowledgement to two. Separate checks rejected cross-owner, stale, malformed, over-window and oversized commands, old invitations, excessive messages and a mismatched origin.
+- NET02. The seeded 146-tick simulation dropped 76 messages and ignored 59 stale deliveries. Peak pending inputs reached 13. The largest prediction discrepancy was nine grid units. Presentation movement stayed within 1.5 units per tick plus floating-point tolerance. All 13 authoritative checkpoints and the final state matched replay. Tests also exercised zero impairment and 65 percent loss, six ticks of delay and up to six additional ticks of jitter. The impairment simulation uses periodic reliable delivery and an explicit settling period.
+
+Real sockets and simulated impairment are separate tests. These results do not measure internet latency, server capacity or production transport security.

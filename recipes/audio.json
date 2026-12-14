@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "license": "MIT",
+  "seed": 168,
+  "bpm": 120,
+  "source": [0, 0, 0],
+  "stems": [
+    { "beat": 0, "notes": [60, 64, 67, 72] },
+    { "beat": 4, "notes": [65, 69, 72, 76] }
+  ],
+  "route": [
+    { "listener": [-1, 0, 0], "obstruction": 0, "send": 0, "hit": 0 },
+    { "listener": [1, 0, 0], "obstruction": 0, "send": 0, "hit": 0 },
+    { "listener": [4, 0, 0], "obstruction": 0, "send": 0, "hit": 0 },
+    { "listener": [1, 0, 0], "obstruction": 1, "send": 0, "hit": 0 },
+    { "listener": [1, 0, 1], "obstruction": 0.5, "send": 0.6, "hit": 0.5 },
+    { "listener": [0, 0, 1], "obstruction": 0, "send": 0.8, "hit": 0 },
+    { "listener": [0, 0, 1], "obstruction": 0, "send": 0.8, "hit": 0.4 },
+    { "listener": [0, 0, 1], "obstruction": 0, "send": 0.8, "hit": 0 }
+  ]
+}

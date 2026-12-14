@@ -1,0 +1,10 @@
+{
+  "seed": 781,
+  "count": 160,
+  "life": 42,
+  "speed": 3.4,
+  "gravity": 0.035,
+  "radius": [1, 2.8, 1.2, 0],
+  "opacity": [0.8, 0.74, 0.3, 0],
+  "color": "#d9fff7"
+}

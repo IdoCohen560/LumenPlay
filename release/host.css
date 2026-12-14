@@ -1,0 +1,51 @@
+body {
+  background: #142039;
+  color: #f0f4ff;
+  font: 16px system-ui;
+  margin: 24px;
+}
+a {
+  color: #79e9cd;
+}
+button,
+input {
+  padding: 9px;
+  margin: 6px;
+  border-radius: 6px;
+  font: inherit;
+}
+main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr));
+  gap: 12px;
+}
+iframe {
+  width: 100%;
+  height: min(76vh, 680px);
+  border: none;
+}
+form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+select {
+  font: inherit;
+  color: inherit;
+  background: #27344c;
+  border: 1px solid #445;
+  padding: 8px;
+  border-radius: 5px;
+}
+#fixture iframe {
+  display: block;
+  margin: auto;
+  width: min(100%, 1040px);
+  height: min(72vh, 760px);
+  pointer-events: none;
+}
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

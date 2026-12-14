@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "output": "pearl",
+  "nodes": [
+    {
+      "id": "ocean",
+      "op": "color",
+      "color": "#1488ff",
+      "weight": 0,
+      "inputs": []
+    },
+    {
+      "id": "aurora",
+      "op": "color",
+      "color": "#39ffae",
+      "weight": 0,
+      "inputs": []
+    },
+    {
+      "id": "jade",
+      "op": "mix",
+      "color": "#000000",
+      "weight": 0.56,
+      "inputs": ["ocean", "aurora"]
+    },
+    {
+      "id": "pearl",
+      "op": "rim",
+      "color": "#f4ffff",
+      "weight": 0.9,
+      "inputs": ["jade"]
+    }
+  ],
+  "burst": {
+    "seed": 781,
+    "count": 160,
+    "life": 60,
+    "speed": 8,
+    "gravity": 0.035,
+    "radius": [1, 3, 1.5, 0],
+    "opacity": [0.8, 0.74, 0.3, 0],
+    "color": "#d9fff7"
+  }
+}

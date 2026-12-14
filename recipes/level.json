@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "license": "MIT",
+  "media": "firefly.json",
+  "models": ["courier.json", "grove.json"],
+  "startup": ["cues", "wisp", "gem", "pickup", "courier_far", "grove_far"],
+  "background": ["garden", "courier_near", "grove_near"]
+}

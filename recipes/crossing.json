@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 1,
+  "start": "lake",
+  "meters": [
+    {
+      "id": "fuel",
+      "label": "Fuel",
+      "max": 5,
+      "initial": 4
+    },
+    {
+      "id": "light",
+      "label": "Signals",
+      "max": 3,
+      "initial": 0
+    },
+    {
+      "id": "time",
+      "label": "Daylight",
+      "max": 6,
+      "initial": 6
+    }
+  ],
+  "states": [
+    {
+      "id": "lake",
+      "title": "01   ·   Above the lake",
+      "text": "Light three signals and keep one fuel for landing. Climb to light the first signal, or take the fast current to save fuel and daylight.",
+      "at": 0,
+      "outcome": "play",
+      "positions": [
+        {
+          "entity": "voyager",
+          "x": 200,
+          "y": 270
+        }
+      ],
+      "hidden": []
+    },
+    {
+      "id": "ridge",
+      "title": "02   ·   The high pass",
+      "text": "A second signal glows over the ridge. Spend one fuel to light it or drift down to the river. Each route takes one daylight.",
+      "at": 1,
+      "outcome": "play",
+      "positions": [
+        {
+          "entity": "voyager",
+          "x": 343,
+          "y": 155
+        }
+      ],
+      "hidden": []
+    },
+    {
+      "id": "bend",
+      "title": "03   ·   River bend",
+      "text": "A supply boat offers two fuel for two daylight. Take the supplies or catch the breeze straight to the watchtower.",
+      "at": 3,
+      "outcome": "play",
+      "positions": [
+        {
+          "entity": "voyager",
+          "x": 410,
+          "y": 320
+        }
+      ],
+      "hidden": []
+    },
+    {
+      "id": "tower",
+      "title": "04   ·   Watchtower",
+      "text": "The tower signal costs one fuel. Beyond here there’s only one more signal, on a long detour. Keep enough fuel to land.",
+      "at": 4,
+      "outcome": "play",
+      "positions": [
+        {
+          "entity": "voyager",
+          "x": 512,
+          "y": 178
+        }
+      ],
+      "hidden": []
+    },
+    {
+      "id": "fork",
+      "title": "05   ·   The last crossing",
+      "text": "The harbor is ahead. A detour for one last signal costs one fuel and two daylight. You need three signals and one fuel to land.",
+      "at": 6,
+      "outcome": "play",
+      "positions": [
+        {
+          "entity": "voyager",
+          "x": 612,
+          "y": 232
+        }
+      ],
+      "hidden": []
+    },
+    {
+      "id": "harbor",
+      "title": "06   ·   Harbor lights",
+      "text": "The harbor keeper checks your three signals. Spend one fuel to ease down onto the landing field.",
+      "at": 7,
+      "outcome": "play",
+      "positions": [
+        {
+          "entity": "voyager",
+          "x": 723,
+          "y": 265
+        }
+      ],
+      "hidden": []
+    },
+    {
+      "id": "home",
+      "title": "Safe on the far shore",
+      "text": "Three lights shine across the valley. The night mail can cross. Try the other flight path to save fuel or daylight.",
+      "at": 8,
+      "outcome": "win",
+      "positions": [
+        {
+          "entity": "voyager",
+          "x": 744,
+          "y": 346
+        }
+      ],
+      "hidden": []
+    },
+    {
+      "id": "dusk",
+      "title": "A night by the lake",
+      "text": "The harbor is closed. With too few signals or too little fuel, you settle beside the lake. Try another route before sunset.",
+      "at": 1,
+      "outcome": "lose",
+      "positions": [
+        {
+          "entity": "voyager",
+          "x": 542,
+          "y": 382
+        }
+      ],
+      "hidden": ["flock"]
+    }
+  ],
+  "actions": [
+    {
+      "id": "climb",
+      "label": "Light the ridge  ·  −2 fuel",
+      "to": "ridge",
+      "from": "lake",
+      "when": [],
+      "change": [
+        {
+          "meter": "fuel",
+          "by": -2
+        },
+        {
+          "meter": "light",
+          "by": 1
+        },
+        {
+          "meter": "time",
+          "by": -1
+        }
+      ]
+    },
+    {
+      "id": "current",
+      "label": "Fast current  ·  save daylight",
+      "to": "ridge",
+      "from": "lake",
+      "when": [],
+      "change": []
+    },
+    {
+      "id": "pass",
+      "label": "Light the pass  ·  −1 fuel",
+      "to": "bend",
+      "from": "ridge",
+      "when": [],
+      "change": [
+        {
+          "meter": "fuel",
+          "by": -1
+        },
+        {
+          "meter": "light",
+          "by": 1
+        },
+        {
+          "meter": "time",
+          "by": -1
+        }
+      ]
+    },
+    {
+      "id": "river",
+      "label": "Drift to the river",
+      "to": "bend",
+      "from": "ridge",
+      "when": [],
+      "change": [
+        {
+          "meter": "time",
+          "by": -1
+        }
+      ]
+    },
+    {
+      "id": "supply",
+      "label": "Resupply  ·  −2 daylight",
+      "to": "tower",
+      "from": "bend",
+      "when": [],
+      "change": [
+        {
+          "meter": "fuel",
+          "by": 2
+        },
+        {
+          "meter": "time",
+          "by": -2
+        }
+      ]
+    },
+    {
+      "id": "breeze",
+      "label": "Catch the breeze",
+      "to": "tower",
+      "from": "bend",
+      "when": [],
+      "change": [
+        {
+          "meter": "time",
+          "by": -1
+        }
+      ]
+    },
+    {
+      "id": "tower",
+      "label": "Light the tower  ·  −1 fuel",
+      "to": "fork",
+      "from": "tower",
+      "when": [],
+      "change": [
+        {
+          "meter": "fuel",
+          "by": -1
+        },
+        {
+          "meter": "light",
+          "by": 1
+        },
+        {
+          "meter": "time",
+          "by": -1
+        }
+      ]
+    },
+    {
+      "id": "bypass",
+      "label": "Skip the tower",
+      "to": "fork",
+      "from": "tower",
+      "when": [],
+      "change": [
+        {
+          "meter": "time",
+          "by": -1
+        }
+      ]
+    },
+    {
+      "id": "detour",
+      "label": "Light the island  ·  −1 fuel",
+      "to": "harbor",
+      "from": "fork",
+      "when": [
+        {
+          "meter": "light",
+          "min": 2,
+          "max": 2
+        },
+        {
+          "meter": "fuel",
+          "min": 2,
+          "max": 5
+        }
+      ],
+      "change": [
+        {
+          "meter": "fuel",
+          "by": -1
+        },
+        {
+          "meter": "light",
+          "by": 1
+        },
+        {
+          "meter": "time",
+          "by": -2
+        }
+      ]
+    },
+    {
+      "id": "approach",
+      "label": "Approach the harbor",
+      "to": "harbor",
+      "from": "fork",
+      "when": [
+        {
+          "meter": "light",
+          "min": 3,
+          "max": 3
+        },
+        {
+          "meter": "fuel",
+          "min": 1,
+          "max": 5
+        }
+      ],
+      "change": [
+        {
+          "meter": "time",
+          "by": -1
+        }
+      ]
+    },
+    {
+      "id": "shore",
+      "label": "Set down by the lake",
+      "to": "dusk",
+      "from": "fork",
+      "when": [
+        {
+          "meter": "light",
+          "min": 0,
+          "max": 2
+        }
+      ],
+      "change": []
+    },
+    {
+      "id": "empty",
+      "label": "Drift to shore",
+      "to": "dusk",
+      "from": "fork",
+      "when": [
+        {
+          "meter": "light",
+          "min": 3,
+          "max": 3
+        },
+        {
+          "meter": "fuel",
+          "min": 0,
+          "max": 0
+        }
+      ],
+      "change": []
+    },
+    {
+      "id": "land",
+      "label": "Land  ·  −1 fuel",
+      "to": "home",
+      "from": "harbor",
+      "when": [],
+      "change": [
+        {
+          "meter": "fuel",
+          "by": -1
+        }
+      ]
+    }
+  ]
+}

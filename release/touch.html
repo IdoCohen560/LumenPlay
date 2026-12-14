@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'"
+    />
+    <title>LumenPlay touch check</title>
+    <link rel="stylesheet" href="host.css" />
+    <script defer src="touch.js"></script>
+  </head>
+  <body>
+    <h1>Touch check</h1>
+    <p>Tap once. Reload for a new trial.</p>
+    <button type="button" id="target">Test tap</button>
+    <p><output id="status">Loading</output></p>
+    <p id="origin"></p>
+    <details>
+      <summary>Event record</summary>
+      <textarea
+        id="report"
+        readonly
+        aria-label="JSON event record"
+        rows="12"
+        cols="24"
+      ></textarea>
+    </details>
+  </body>
+</html>

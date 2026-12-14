@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 1,
+  "initial": {
+    "state": "lake",
+    "values": {
+      "fuel": 4,
+      "light": 0,
+      "time": 6
+    },
+    "outcome": "play",
+    "available": [
+      "climb",
+      "current"
+    ]
+  },
+  "routes": [
+    {
+      "id": "path-1",
+      "steps": [
+        {
+          "action": "climb",
+          "state": "ridge",
+          "values": {
+            "fuel": 2,
+            "light": 1,
+            "time": 5
+          },
+          "outcome": "play",
+          "available": [
+            "pass",
+            "river"
+          ]
+        },
+        {
+          "action": "pass",
+          "state": "bend",
+          "values": {
+            "fuel": 1,
+            "light": 2,
+            "time": 4
+          },
+          "outcome": "play",
+          "available": [
+            "supply",
+            "breeze"
+          ]
+        },
+        {
+          "action": "supply",
+          "state": "tower",
+          "values": {
+            "fuel": 3,
+            "light": 2,
+            "time": 2
+          },
+          "outcome": "play",
+          "available": [
+            "tower",
+            "bypass"
+          ]
+        },
+        {
+          "action": "tower",
+          "state": "fork",
+          "values": {
+            "fuel": 2,
+            "light": 3,
+            "time": 1
+          },
+          "outcome": "play",
+          "available": [
+            "approach"
+          ]
+        },
+        {
+          "action": "approach",
+          "state": "harbor",
+          "values": {
+            "fuel": 2,
+            "light": 3,
+            "time": 0
+          },
+          "outcome": "play",
+          "available": [
+            "land"
+          ]
+        },
+        {
+          "action": "land",
+          "state": "home",
+          "values": {
+            "fuel": 1,
+            "light": 3,
+            "time": 0
+          },
+          "outcome": "win",
+          "available": []
+        }
+      ]
+    },
+    {
+      "id": "path-2",
+      "steps": [
+        {
+          "action": "climb",
+          "state": "ridge",
+          "values": {
+            "fuel": 2,
+            "light": 1,
+            "time": 5
+          },
+          "outcome": "play",
+          "available": [
+            "pass",
+            "river"
+          ]
+        },
+        {
+          "action": "pass",
+          "state": "bend",
+          "values": {
+            "fuel": 1,
+            "light": 2,
+            "time": 4
+          },
+          "outcome": "play",
+          "available": [
+            "supply",
+            "breeze"
+          ]
+        },
+        {
+          "action": "supply",
+          "state": "tower",
+          "values": {
+            "fuel": 3,
+            "light": 2,
+            "time": 2
+          },
+          "outcome": "play",
+          "available": [
+            "tower",
+            "bypass"
+          ]
+        },
+        {
+          "action": "bypass",
+          "state": "fork",
+          "values": {
+            "fuel": 3,
+            "light": 2,
+            "time": 1
+          },
+          "outcome": "play",
+          "available": [
+            "shore"
+          ]
+        },
+        {
+          "action": "shore",
+          "state": "dusk",
+          "values": {
+            "fuel": 3,
+            "light": 2,
+            "time": 1
+          },
+          "outcome": "lose",
+          "available": []
+        }
+      ]
+    },
+    {
+      "id": "path-3",
+      "steps": [
+        {
+          "action": "climb",
+          "state": "ridge",
+          "values": {
+            "fuel": 2,
+            "light": 1,
+            "time": 5
+          },
+          "outcome": "play",
+          "available": [
+            "pass",
+            "river"
+          ]
+        },
+        {
+          "action": "pass",
+          "state": "bend",
+          "values": {
+            "fuel": 1,
+            "light": 2,
+            "time": 4
+          },
+          "outcome": "play",
+          "available": [
+            "supply",
+            "breeze"
+          ]
+        },
+        {
+          "action": "breeze",
+          "state": "tower",
+          "values": {
+            "fuel": 1,
+            "light": 2,
+            "time": 3
+          },
+          "outcome": "play",
+          "available": [
+            "tower",
+            "bypass"
+          ]
+        },
+        {
+          "action": "tower",
+          "state": "fork",
+          "values": {
+            "fuel": 0,
+            "light": 3,
+            "time": 2
+          },
+          "outcome": "play",
+          "available": [
+            "empty"
+          ]
+        },
+        {
+          "action": "empty",
+          "state": "dusk",
+          "values": {
+            "fuel": 0,
+            "light": 3,
+            "time": 2
+          },
+          "outcome": "lose",
+          "available": []
+        }
+      ]
+    },
+    {
+      "id": "path-4",
+      "steps": [
+        {
+          "action": "current",
+          "state": "ridge",
+          "values": {
+            "fuel": 4,
+            "light": 0,
+            "time": 6
+          },
+          "outcome": "play",
+          "available": [
+            "pass",
+            "river"
+          ]
+        },
+        {
+          "action": "pass",
+          "state": "bend",
+          "values": {
+            "fuel": 3,
+            "light": 1,
+            "time": 5
+          },
+          "outcome": "play",
+          "available": [
+            "supply",
+            "breeze"
+          ]
+        },
+        {
+          "action": "supply",
+          "state": "tower",
+          "values": {
+            "fuel": 5,
+            "light": 1,
+            "time": 3
+          },
+          "outcome": "play",
+          "available": [
+            "tower",
+            "bypass"
+          ]
+        },
+        {
+          "action": "tower",
+          "state": "fork",
+          "values": {
+            "fuel": 4,
+            "light": 2,
+            "time": 2
+          },
+          "outcome": "play",
+          "available": [
+            "detour",
+            "shore"
+          ]
+        },
+        {
+          "action": "detour",
+          "state": "harbor",
+          "values": {
+            "fuel": 3,
+            "light": 3,
+            "time": 0
+          },
+          "outcome": "play",
+          "available": [
+            "land"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "path-5",
+      "steps": [
+        {
+          "action": "climb",
+          "state": "ridge",
+          "values": {
+            "fuel": 2,
+            "light": 1,
+            "time": 5
+          },
+          "outcome": "play",
+          "available": [
+            "pass",
+            "river"
+          ]
+        },
+        {
+          "action": "river",
+          "state": "bend",
+          "values": {
+            "fuel": 2,
+            "light": 1,
+            "time": 4
+          },
+          "outcome": "play",
+          "available": [
+            "supply",
+            "breeze"
+          ]
+        }
+      ]
+    }
+  ]
+}

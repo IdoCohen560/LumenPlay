@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "template": "collect",
+  "steps": [
+    {
+      "action": "ArrowRight",
+      "ticks": 113,
+      "count": 0,
+      "won": false,
+      "playerBounds": [621, 216, 621, 216]
+    },
+    { "action": "ArrowRight", "count": 1, "won": false },
+    { "action": "wait", "ticks": 5, "count": 1, "won": false },
+    {
+      "action": "tap",
+      "point": [56, 216],
+      "ticks": 120,
+      "count": 1,
+      "won": false,
+      "playerBounds": [54, 214, 58, 218]
+    }
+  ]
+}

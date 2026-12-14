@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; connect-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'"
+    />
+    <title>LumenPlay</title>
+    <link rel="stylesheet" href="studio/game.css" />
+    <script type="module" src="studio/game.js"></script>
+  </head>
+  <body class="player">
+    <main>
+      <header>
+        <h1></h1>
+        <button hidden id="voice" aria-pressed="false">Voice off</button
+        ><button id="reset">Restart</button>
+      </header>
+      <div class="screen">
+        <canvas width="960" height="540" aria-label="Game scene"></canvas>
+      </div>
+      <section>
+        <div id="meters"></div>
+        <div aria-live="polite" aria-atomic="true">
+          <h2></h2>
+          <p id="message">Loading…</p>
+        </div>
+        <nav aria-label="Actions"></nav>
+        <small id="notice" role="status"></small>
+      </section>
+    </main>
+  </body>
+</html>

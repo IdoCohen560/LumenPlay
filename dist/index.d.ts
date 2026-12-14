@@ -1,5 +1,10 @@
 export declare function clock(update: (dt: number) => void, hz?: number): (elapsed: number) => number;
-export declare function loop(update: (dt: number) => void, draw: (alpha: number, elapsed: number) => void, onActive?: (active: boolean) => void, hz?: number): {
+export declare function loop(update: (dt: number) => void, draw: (alpha: number, elapsed: number) => void, onActive?: (active: boolean) => void, hz?: number, measure?: (sample: {
+    updateMs: number;
+    drawMs: number;
+    droppedMs: number;
+    elapsedMs: number;
+}) => void): {
     start(): void;
     pause(): void;
     destroy(): void;

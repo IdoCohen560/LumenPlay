@@ -1,0 +1,595 @@
+{
+  "output": "before",
+  "elapsedSeconds": 28,
+  "requests": [
+    {
+      "name": "1-cold-on.json",
+      "host": {
+        "logicalCPUs": 8,
+        "availableParallelism": 8,
+        "intervals": [
+          {
+            "durationMs": 4440,
+            "busyPercent": 33.4,
+            "load1m": 5
+          }
+        ]
+      },
+      "requests": [
+        "metered/index.html",
+        "metered/game.js",
+        "metered/style.css",
+        "metered/engine/index.js",
+        "metered/engine/world.js",
+        "metered/game.json",
+        "metered/rules.json"
+      ]
+    },
+    {
+      "name": "1-warm-on.json",
+      "host": {
+        "logicalCPUs": 8,
+        "availableParallelism": 8,
+        "intervals": [
+          {
+            "durationMs": 4393,
+            "busyPercent": 30.8,
+            "load1m": 5.24
+          }
+        ]
+      },
+      "requests": [
+        "metered/game.json",
+        "metered/rules.json"
+      ]
+    },
+    {
+      "name": "2-cold-on.json",
+      "host": {
+        "logicalCPUs": 8,
+        "availableParallelism": 8,
+        "intervals": [
+          {
+            "durationMs": 4415,
+            "busyPercent": 31.8,
+            "load1m": 4.82
+          }
+        ]
+      },
+      "requests": [
+        "metered/index.html",
+        "metered/style.css",
+        "metered/game.js",
+        "metered/engine/index.js",
+        "metered/engine/world.js",
+        "metered/game.json",
+        "metered/rules.json"
+      ]
+    },
+    {
+      "name": "2-warm-on.json",
+      "host": {
+        "logicalCPUs": 8,
+        "availableParallelism": 8,
+        "intervals": [
+          {
+            "durationMs": 4421,
+            "busyPercent": 35.7,
+            "load1m": 4.82
+          }
+        ]
+      },
+      "requests": [
+        "metered/rules.json",
+        "metered/game.json"
+      ]
+    },
+    {
+      "name": "3-cold-off.json",
+      "host": {
+        "logicalCPUs": 8,
+        "availableParallelism": 8,
+        "intervals": [
+          {
+            "durationMs": 4407,
+            "busyPercent": 29,
+            "load1m": 4.44
+          }
+        ]
+      },
+      "requests": [
+        "Orchard/index.html",
+        "Orchard/style.css",
+        "Orchard/game.js",
+        "Orchard/engine/index.js",
+        "Orchard/engine/world.js",
+        "Orchard/rules.json",
+        "Orchard/game.json"
+      ]
+    },
+    {
+      "name": "3-warm-off.json",
+      "host": {
+        "logicalCPUs": 8,
+        "availableParallelism": 8,
+        "intervals": [
+          {
+            "durationMs": 4381,
+            "busyPercent": 32.6,
+            "load1m": 4.64
+          }
+        ]
+      },
+      "requests": [
+        "Orchard/rules.json",
+        "Orchard/game.json"
+      ]
+    }
+  ],
+  "fixture": {
+    "version": "0.2.0",
+    "seed": 42,
+    "motion": 1,
+    "game": "Orchard",
+    "revision": "sha256:9681ad0f10b0e5d6501301ad2dc0aee64628845ee146fab8ca3e1d6eac6194c3",
+    "probe": {
+      "device.js": "sha256:4e6ef6e546d7e8dabdde496ba26dcdac1734c92b57b46fe85d617cddf058ec78",
+      "device.html": "sha256:687d8114705e21eafb20e4250486857f75e5f47ce1a93a0ea349d9398b234fe6",
+      "host.css": "sha256:55dbf6e1c44e2d9c44cdf5af5b0953ddf89a5f8e17fe2959d1bb0e022011b79a",
+      "trace.js": "sha256:5a707b6383666a077b29922277cf722cff8114a22b35e0156e9a2b72259e72da"
+    },
+    "meter": "sha256:d24b5d4b42b202d543ee41c9b0ddc46d99922f2f4642b472409f45026277bf07"
+  },
+  "profile": {
+    "device": "linux x64 · headless webkit 26.4",
+    "kind": "headless",
+    "power": "unknown",
+    "gpu": "unknown",
+    "refreshHz": null,
+    "network": "local",
+    "tier": "unknown",
+    "hz": 60,
+    "run": "smoke",
+    "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+    "viewport": [
+      1366,
+      900
+    ],
+    "dpr": 1,
+    "renderer": "canvas2d",
+    "quality": "standard",
+    "reducedMotion": false,
+    "gameViewport": [
+      1040,
+      648
+    ]
+  },
+  "runs": [
+    {
+      "started": "2026-12-12T22:55:56.048Z",
+      "cache": "cold",
+      "meter": "on",
+      "firstControllableMs": 68,
+      "transferBytes": 26816,
+      "frames": 187,
+      "elapsedMs": 3009,
+      "complete": true,
+      "frameMs": {
+        "p50": 16,
+        "p95": 17,
+        "p99": 17
+      },
+      "firstMinuteMs": {
+        "p50": 16,
+        "p95": 17,
+        "p99": 17
+      },
+      "lastMinuteMs": {
+        "p50": 16,
+        "p95": 17,
+        "p99": 17
+      },
+      "hitches": 0,
+      "updateMs": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 1
+      },
+      "drawMs": {
+        "p50": 0,
+        "p95": 1,
+        "p99": 1.0000000000004547
+      },
+      "droppedMs": 0,
+      "withinFrameBudget": true,
+      "pacing": {
+        "lateFrames": 0,
+        "longestLateStreak": 0,
+        "lateExcessMs": 0,
+        "worstIndex": 7,
+        "worstIntervalMs": 17,
+        "precedingWork": {
+          "observed": 0,
+          "updateAndDrawMs": null,
+          "overBudget": {
+            "update": 0,
+            "draw": 0,
+            "combined": 0
+          }
+        }
+      },
+      "longTasks": null,
+      "inputs": 6,
+      "inputToNextFrameMs": {
+        "p50": 16,
+        "p95": 23.000000000000057,
+        "p99": 23.000000000000057
+      },
+      "movement": {
+        "holds": 5,
+        "misses": 0,
+        "inputToDrawMs": {
+          "p50": 23.000000000000057,
+          "p95": 32,
+          "p99": 32
+        }
+      },
+      "minuteDeltaP95Ms": null,
+      "coldStartWithinBudget": null,
+      "firstHitches": [],
+      "sampleHash": "sha256:e5744812b023681c9b7b14d80eb49b17103ade2c5e8dea1cdf62e90e6cb03bcf"
+    },
+    {
+      "started": "2026-12-12T22:56:00.537Z",
+      "cache": "warm",
+      "meter": "on",
+      "firstControllableMs": 45,
+      "transferBytes": 761,
+      "frames": 187,
+      "elapsedMs": 3009,
+      "complete": true,
+      "frameMs": {
+        "p50": 16,
+        "p95": 17,
+        "p99": 17
+      },
+      "firstMinuteMs": {
+        "p50": 16,
+        "p95": 17,
+        "p99": 17
+      },
+      "lastMinuteMs": {
+        "p50": 16,
+        "p95": 17,
+        "p99": 17
+      },
+      "hitches": 0,
+      "updateMs": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 1
+      },
+      "drawMs": {
+        "p50": 0,
+        "p95": 1,
+        "p99": 1.0000000000004547
+      },
+      "droppedMs": 0,
+      "withinFrameBudget": true,
+      "pacing": {
+        "lateFrames": 0,
+        "longestLateStreak": 0,
+        "lateExcessMs": 0,
+        "worstIndex": 1,
+        "worstIntervalMs": 17,
+        "precedingWork": {
+          "observed": 0,
+          "updateAndDrawMs": null,
+          "overBudget": {
+            "update": 0,
+            "draw": 0,
+            "combined": 0
+          }
+        }
+      },
+      "longTasks": null,
+      "inputs": 6,
+      "inputToNextFrameMs": {
+        "p50": 16,
+        "p95": 16.99999999999909,
+        "p99": 16.99999999999909
+      },
+      "movement": {
+        "holds": 5,
+        "misses": 0,
+        "inputToDrawMs": {
+          "p50": 16.99999999999909,
+          "p95": 32.00000000000091,
+          "p99": 32.00000000000091
+        }
+      },
+      "minuteDeltaP95Ms": null,
+      "coldStartWithinBudget": null,
+      "firstHitches": [],
+      "sampleHash": "sha256:7684aa467292b11f09d7da672ede0e797c18c610d04ac0fc646218228415436b"
+    },
+    {
+      "started": "2026-12-12T22:56:05.258Z",
+      "cache": "cold",
+      "meter": "on",
+      "firstControllableMs": 58,
+      "transferBytes": 26816,
+      "frames": 187,
+      "elapsedMs": 3010,
+      "complete": true,
+      "frameMs": {
+        "p50": 16,
+        "p95": 17,
+        "p99": 17
+      },
+      "firstMinuteMs": {
+        "p50": 16,
+        "p95": 17,
+        "p99": 17
+      },
+      "lastMinuteMs": {
+        "p50": 16,
+        "p95": 17,
+        "p99": 17
+      },
+      "hitches": 0,
+      "updateMs": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0.9999999999995453
+      },
+      "drawMs": {
+        "p50": 0,
+        "p95": 1,
+        "p99": 1.0000000000004547
+      },
+      "droppedMs": 0,
+      "withinFrameBudget": true,
+      "pacing": {
+        "lateFrames": 0,
+        "longestLateStreak": 0,
+        "lateExcessMs": 0,
+        "worstIndex": 10,
+        "worstIntervalMs": 17,
+        "precedingWork": {
+          "observed": 0,
+          "updateAndDrawMs": null,
+          "overBudget": {
+            "update": 0,
+            "draw": 0,
+            "combined": 0
+          }
+        }
+      },
+      "longTasks": null,
+      "inputs": 6,
+      "inputToNextFrameMs": {
+        "p50": 16,
+        "p95": 20,
+        "p99": 20
+      },
+      "movement": {
+        "holds": 5,
+        "misses": 0,
+        "inputToDrawMs": {
+          "p50": 20,
+          "p95": 33,
+          "p99": 33
+        }
+      },
+      "minuteDeltaP95Ms": null,
+      "coldStartWithinBudget": null,
+      "firstHitches": [],
+      "sampleHash": "sha256:fbcf68adfc9231a7c9283e223f97b16607c60e8d872ac31b6e403145afe6a80c"
+    },
+    {
+      "started": "2026-12-12T22:56:09.751Z",
+      "cache": "warm",
+      "meter": "on",
+      "firstControllableMs": 36,
+      "transferBytes": 761,
+      "frames": 187,
+      "elapsedMs": 3009,
+      "complete": true,
+      "frameMs": {
+        "p50": 16,
+        "p95": 17,
+        "p99": 17
+      },
+      "firstMinuteMs": {
+        "p50": 16,
+        "p95": 17,
+        "p99": 17
+      },
+      "lastMinuteMs": {
+        "p50": 16,
+        "p95": 17,
+        "p99": 17
+      },
+      "hitches": 0,
+      "updateMs": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 1
+      },
+      "drawMs": {
+        "p50": 0,
+        "p95": 1,
+        "p99": 1
+      },
+      "droppedMs": 0,
+      "withinFrameBudget": true,
+      "pacing": {
+        "lateFrames": 0,
+        "longestLateStreak": 0,
+        "lateExcessMs": 0,
+        "worstIndex": 6,
+        "worstIntervalMs": 17,
+        "precedingWork": {
+          "observed": 0,
+          "updateAndDrawMs": null,
+          "overBudget": {
+            "update": 0,
+            "draw": 0,
+            "combined": 0
+          }
+        }
+      },
+      "longTasks": null,
+      "inputs": 6,
+      "inputToNextFrameMs": {
+        "p50": 16,
+        "p95": 22,
+        "p99": 22
+      },
+      "movement": {
+        "holds": 5,
+        "misses": 0,
+        "inputToDrawMs": {
+          "p50": 21,
+          "p95": 36,
+          "p99": 36
+        }
+      },
+      "minuteDeltaP95Ms": null,
+      "coldStartWithinBudget": null,
+      "firstHitches": [],
+      "sampleHash": "sha256:0d9eff7210539ea35b1bfa90e4be9a36460565f86a7884d1ea90a81532986417"
+    },
+    {
+      "started": "2026-12-12T22:56:14.445Z",
+      "cache": "cold",
+      "meter": "off",
+      "firstControllableMs": 66,
+      "transferBytes": 26728,
+      "frames": 187,
+      "elapsedMs": 3011,
+      "complete": true,
+      "frameMs": {
+        "p50": 16,
+        "p95": 17,
+        "p99": 17
+      },
+      "firstMinuteMs": {
+        "p50": 16,
+        "p95": 17,
+        "p99": 17
+      },
+      "lastMinuteMs": {
+        "p50": 16,
+        "p95": 17,
+        "p99": 17
+      },
+      "hitches": 0,
+      "updateMs": null,
+      "drawMs": null,
+      "droppedMs": null,
+      "withinFrameBudget": true,
+      "pacing": {
+        "lateFrames": 0,
+        "longestLateStreak": 0,
+        "lateExcessMs": 0,
+        "worstIndex": 5,
+        "worstIntervalMs": 17,
+        "precedingWork": null
+      },
+      "longTasks": null,
+      "inputs": 5,
+      "inputToNextFrameMs": {
+        "p50": 16,
+        "p95": 22,
+        "p99": 22
+      },
+      "movement": null,
+      "minuteDeltaP95Ms": null,
+      "coldStartWithinBudget": null,
+      "firstHitches": [],
+      "sampleHash": "sha256:ed4c190734dc903b7caac3ef3ef61e94ad134be3161b6cb9734dd7c900a69d48"
+    },
+    {
+      "started": "2026-12-12T22:56:18.904Z",
+      "cache": "warm",
+      "meter": "off",
+      "firstControllableMs": 41,
+      "transferBytes": 761,
+      "frames": 187,
+      "elapsedMs": 3010,
+      "complete": true,
+      "frameMs": {
+        "p50": 16,
+        "p95": 17,
+        "p99": 17
+      },
+      "firstMinuteMs": {
+        "p50": 16,
+        "p95": 17,
+        "p99": 17
+      },
+      "lastMinuteMs": {
+        "p50": 16,
+        "p95": 17,
+        "p99": 17
+      },
+      "hitches": 0,
+      "updateMs": null,
+      "drawMs": null,
+      "droppedMs": null,
+      "withinFrameBudget": true,
+      "pacing": {
+        "lateFrames": 0,
+        "longestLateStreak": 0,
+        "lateExcessMs": 0,
+        "worstIndex": 0,
+        "worstIntervalMs": 17,
+        "precedingWork": null
+      },
+      "longTasks": null,
+      "inputs": 6,
+      "inputToNextFrameMs": {
+        "p50": 16,
+        "p95": 18,
+        "p99": 18
+      },
+      "movement": null,
+      "minuteDeltaP95Ms": null,
+      "coldStartWithinBudget": null,
+      "firstHitches": [],
+      "sampleHash": "sha256:069bb81f14f64243b9dc4a45caf7c04bc719c94095551ea0631a86d7da02dbae"
+    }
+  ],
+  "paired": [
+    {
+      "cache": "cold",
+      "measured": 2,
+      "controls": 1,
+      "misses": 0,
+      "controlMisses": 0,
+      "medianP95Ms": 17,
+      "controlMedianP95Ms": 17,
+      "observerDeltaMs": 0
+    },
+    {
+      "cache": "warm",
+      "measured": 2,
+      "controls": 1,
+      "misses": 0,
+      "controlMisses": 0,
+      "medianP95Ms": 17,
+      "controlMedianP95Ms": 17,
+      "observerDeltaMs": 0
+    }
+  ],
+  "blockers": [
+    "LAB_ENVIRONMENT",
+    "SHORT_RUN",
+    "MISSING_COLD_RUNS",
+    "MISSING_WARM_RUNS"
+  ],
+  "readyForHardwareReview": false,
+  "deviceVerified": false
+}

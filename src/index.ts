@@ -20,6 +20,12 @@ export function loop(
   draw: (alpha: number, elapsed: number) => void,
   onActive = (active: boolean) => {},
   hz = 60,
+  measure?: (sample: {
+    updateMs: number;
+    drawMs: number;
+    droppedMs: number;
+    elapsedMs: number;
+  }) => void,
 ) {
   const tick = clock(update, hz);
   let id = 0,
@@ -30,9 +36,17 @@ export function loop(
   function frame(now: number) {
     if (!active) return;
     const elapsed = last === undefined ? 0 : (now - last) / 1000;
+    const begin = measure ? performance.now() : 0;
     const alpha = tick(elapsed);
+    const updated = measure ? performance.now() : 0;
     last = now;
     draw(alpha, elapsed);
+    measure?.({
+      updateMs: updated - begin,
+      drawMs: performance.now() - updated,
+      droppedMs: Math.max(0, elapsed - 5 / hz) * 1000,
+      elapsedMs: elapsed * 1000,
+    });
     if (active) id = requestAnimationFrame(frame);
   }
   function sync() {

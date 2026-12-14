@@ -1,0 +1,11 @@
+# Character animation checks · 2026-12-12
+
+Run `npm run build` and `node --test tests/rig.mjs tests/cinema.mjs`. The local run included Chromium software WebGL and FFmpeg Flite. The offline waveform portion requires that provider. See [the motion guide](../../stage.md).
+
+- AN02. [Rig tests](../../../tests/rig.mjs) accumulated 300 root deltas at 60 Hz on grades of +0.15 and −0.15. The hips traveled five world units in each run. The fixtures compare planted feet to the slope and prior stance point within 0.0001 world units. The default CLI run measured 308 contacts with worst endpoint error below 1e-12. Separate checks cover unreachable, folded and collinear limbs.
+- AN03. A 2-to-3 height transfer tested a rotated rest pose, an axis change, shortest-arc interpolation, a missing binding and loop displacement. A second transfer imported the authored BVH stride with explicit centimeter scaling. Mixed channel order, excessive frame counts, duplicate channels, duplicate names, truncation, trailing data and unsupported units are covered. The export test reads back target names and root displacement from clip.json.
+- AN04. [Cinematic tests](../../../tests/cinema.mjs) suspended a 24 kHz offline audio context at 0.752 s and read the expected E pose. A seek to 0.96 s and further playback returned the rounded O pose at 1.06133 s. Measured peaks were 0 before speech, 0.355 during the first window, 0.440 after seek and 0 after skip. Skipping cleared subtitle and mouth weights. The timing fixture is hand-authored.
+- AN05. Tests check shot interpolation, a camera cut, light and gesture weights, subtitles, marker order, pause, rewind, skip and explicit restart. Chromium rendered the nested static export and exercised slider, playback and skip controls.
+- PH05. The ragdoll reached the height surface, retained segment length within 0.005 and blended back over 20 ticks. After 540 steps every point of a 99-point cloth moved less than 0.0001 units on the next tick. The two corners stayed pinned. Both solvers reported zero iterations at range. Chromium exercised ragdoll, recovery and reduced cloth.
+
+No physical tracking, mobile performance, production rig fidelity or automatic phoneme alignment is inferred from these fixtures.

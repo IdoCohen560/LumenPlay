@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "template": "prism",
+  "steps": [
+    { "action": "ArrowUp", "count": 1, "won": false },
+    { "action": "tapRight", "count": 2, "won": false },
+    { "action": "undo", "count": 1, "won": false },
+    { "action": "restart", "count": 0, "won": false }
+  ]
+}

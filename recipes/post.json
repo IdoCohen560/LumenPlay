@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "title": "Glimmer Post",
+  "level": "level.json",
+  "actor": "courier",
+  "world": "grove",
+  "idle": "look",
+  "walk": "stride",
+  "run": "stride",
+  "music": "garden",
+  "pickup": "pickup",
+  "greeting": "welcome",
+  "home": [0, 2.15],
+  "radius": 3.4,
+  "lights": [
+    { "name": "Reed", "position": [-1.8, 0.42], "color": "#62ffdb" },
+    { "name": "Ember", "position": [1.9, 0.6], "color": "#ffae55" },
+    { "name": "Iris", "position": [0, -1.85], "color": "#ce9fff" }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "template": "prism",
+  "name": "Prism",
+  "seed": 42,
+  "engineVersion": "0.1.0"
+}

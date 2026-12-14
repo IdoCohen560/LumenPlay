@@ -1,0 +1,158 @@
+{
+  "version": "0.2.0",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./scene": {
+      "types": "./dist/scene.d.ts",
+      "import": "./dist/scene.js"
+    },
+    "./systems": {
+      "types": "./dist/systems.d.ts",
+      "import": "./dist/systems.js"
+    },
+    "./player": {
+      "types": "./dist/player.d.ts",
+      "import": "./dist/player.js"
+    },
+    "./assets": {
+      "types": "./dist/assets.d.ts",
+      "import": "./dist/assets.js"
+    },
+    "./media": {
+      "types": "./dist/media.d.ts",
+      "import": "./dist/media.js"
+    },
+    "./texture": {
+      "types": "./dist/texture.d.ts",
+      "import": "./dist/texture.js"
+    },
+    "./render": {
+      "types": "./dist/render.d.ts",
+      "import": "./dist/render.js"
+    },
+    "./motion": {
+      "types": "./dist/motion.d.ts",
+      "import": "./dist/motion.js"
+    },
+    "./tiles": {
+      "types": "./dist/tiles.d.ts",
+      "import": "./dist/tiles.js"
+    },
+    "./physics": {
+      "types": "./dist/physics.d.ts",
+      "import": "./dist/physics.js"
+    },
+    "./landscape": {
+      "types": "./dist/landscape.d.ts",
+      "import": "./dist/landscape.js"
+    },
+    "./shaders": {
+      "types": "./dist/shaders.d.ts",
+      "import": "./dist/shaders.js"
+    },
+    "./forest": {
+      "types": "./dist/forest.d.ts",
+      "import": "./dist/forest.js"
+    },
+    "./water": {
+      "types": "./dist/water.d.ts",
+      "import": "./dist/water.js"
+    },
+    "./effects": {
+      "types": "./dist/effects.d.ts",
+      "import": "./dist/effects.js"
+    },
+    "./volume": {
+      "types": "./dist/volume.d.ts",
+      "import": "./dist/volume.js"
+    },
+    "./audio": {
+      "types": "./dist/audio.d.ts",
+      "import": "./dist/audio.js"
+    },
+    "./dialogue": {
+      "types": "./dist/dialogue.d.ts",
+      "import": "./dist/dialogue.js"
+    },
+    "./rig": {
+      "types": "./dist/rig.d.ts",
+      "import": "./dist/rig.js"
+    },
+    "./cinema": {
+      "types": "./dist/cinema.d.ts",
+      "import": "./dist/cinema.js"
+    },
+    "./constraints": {
+      "types": "./dist/constraints.d.ts",
+      "import": "./dist/constraints.js"
+    },
+    "./stage": {
+      "types": "./dist/stage.d.ts",
+      "import": "./dist/stage.js"
+    },
+    "./navigation": {
+      "types": "./dist/navigation.d.ts",
+      "import": "./dist/navigation.js"
+    },
+    "./behavior": {
+      "types": "./dist/behavior.d.ts",
+      "import": "./dist/behavior.js"
+    },
+    "./network": {
+      "types": "./dist/network.d.ts",
+      "import": "./dist/network.js"
+    },
+    "./visibility": {
+      "types": "./dist/visibility.d.ts",
+      "import": "./dist/visibility.js"
+    },
+    "./sequencer": {
+      "types": "./dist/sequencer.d.ts",
+      "import": "./dist/sequencer.js"
+    },
+    "./embed": {
+      "types": "./dist/embed.d.ts",
+      "import": "./dist/embed.js"
+    },
+    "./platform": {
+      "types": "./dist/platform.d.ts",
+      "import": "./dist/platform.js"
+    }
+  },
+  "declarations": {
+    "assets.d.ts": "d3a02363046af0f77e296a640177ccc9cf437a1323ab77bcd307c1caf8cb4e4e",
+    "audio.d.ts": "71f8ce4ecee9e595275c191efd682e9dd7bdad7bb5b3196f7d093437fb148f88",
+    "behavior.d.ts": "cb9f7c4a3d2d0406da6e6a5db3e51590317f2db7426bfbea6bd62f2e9fa3f0e9",
+    "cinema.d.ts": "6e75c12364e14488ebf4ed182e86a8fa6bd3bd515ee83b4dd01761c616e36be2",
+    "constraints.d.ts": "cfa4ff5918211c9b4b733f77493e25f38c789ddb810ac80d7f714f913f7e32a1",
+    "dialogue.d.ts": "bbce11ff87a97ac57b215e72bc967d1bb5f244fa1cc02af2345111ff6b4b9a07",
+    "effects.d.ts": "f1cbf043fec3888546532b095cc73885da22b8f8b4c4b0054ed610b0ab7d9d47",
+    "embed.d.ts": "24af4eb1e068a7430d63ed6c439246a4afc8d8486932dc581fa5d362bbe1b349",
+    "forest.d.ts": "e458233efba1a24b9221ac7fef420b6cb811bea04a6fc88dd9ee4ba8a00412f7",
+    "index.d.ts": "de9268c8ba9b23aa4f33fd418e90b1fbe67c7168ece4d106e165a6930a037dd4",
+    "landscape.d.ts": "67bac34d3c6f9e7a220cf5523ee1090a0babd76772f73b908b003fb520c76855",
+    "media.d.ts": "8702ef86001da2efec71cdc5b83fbb44582056820438c76b40ff0564135218c9",
+    "motion.d.ts": "88378f268e78aa17f58ea94ce37929d502dffe989b38baf978c30357b4fab2b4",
+    "navigation.d.ts": "1d413df1547cc424aebe591be07a456d527d4d876598fc96ce8b44d08fab6738",
+    "network.d.ts": "faf3ec26e2e16943957afe3a964336c7dd6f2869136b5aeb53a96f65739a8328",
+    "physics.d.ts": "d4d902f943de59d07663e97e2ba1298752c8e63f3e4b9953af65b820b34d8af9",
+    "platform.d.ts": "1aab50c93c4e14a4a186fa602c754cba1bc22ab8d9aea474c22dfafcb2c02d98",
+    "player.d.ts": "6d16d0ee7a647cb61e827173b7373a3a0ed090a285356795d4341e24e18ac19a",
+    "render.d.ts": "6c4479295055ca6e731801782a81ef0134dd49d02262cec5e523c81354eb89e3",
+    "rig.d.ts": "7d6a85f10b09584ba172c3a9cbe6828913df4c4879b38daab24c006fb85bc4a1",
+    "scene.d.ts": "ff526e7d4aabd139e6e505f090a47b540b5695c9b765ebf6d6acebfa6d19c3e2",
+    "sequencer.d.ts": "2142b435b0e768548160436e1a7bd90e72f1e6990ac2eb9878bcf46ffc704020",
+    "shaders.d.ts": "940e384a494a2ec9f3c4bbde0f502b6d8d2982fa865ee7926953e6d42af0e171",
+    "stage.d.ts": "36047a61c81e54feda5dea9c4cf6a3156a486b12a5bc81876b8d5bd0913afdb4",
+    "systems.d.ts": "033cb410edc641d6993ad2412547af2a458ba9c578e0cd52ea350e8af99036b9",
+    "texture.d.ts": "3309ee9c3b7f306140f6c3e18110d5eda94263dc044ab78dccc4b650742c4b03",
+    "tiles.d.ts": "5bf84640ffe51cc0cb822dba98f725937bd02a3271089de153c0cd598da7f54a",
+    "visibility.d.ts": "7422e0fda3134a5b904e326e5ef62c8605fd0f9e3c475a83684d6097b1210e47",
+    "volume.d.ts": "b34b61b513db30f4de22c189ffca2b5c34c0c9f8c2165559035cf8b9a54509d5",
+    "water.d.ts": "74f6ae4f1a697af6e1d170d92f6cadd01d321987e087ddb11570fa230148ff12",
+    "world.d.ts": "be6e2ee38c787f4059e5b07bf954727cc358e72db8e821d37606023254d89ae7"
+  }
+}

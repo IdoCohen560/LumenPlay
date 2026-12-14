@@ -1,0 +1,58 @@
+body {
+  background: #14151a;
+  color: #f6e8da;
+  font: 16px system-ui;
+}
+main {
+  width: min(94vw, 60vh, 660px);
+  margin: 4vh auto;
+}
+header,
+footer,
+label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+header {
+  font: 13px monospace;
+  color: #f9bb8c;
+}
+h1 {
+  font: italic clamp(2rem, 5vh, 4rem) Georgia;
+  margin: 1rem 0;
+}
+canvas {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 1rem;
+}
+footer,
+label {
+  margin: 1rem 0;
+}
+input {
+  accent-color: #f7b980;
+  flex: 1;
+}
+button,
+select {
+  border: none;
+  border-radius: 1.25rem;
+  padding: 0.55rem 0.9rem;
+  font: inherit;
+  color: #faf7f5;
+  background: #34343e;
+  cursor: pointer;
+}
+button {
+  color: #221c1b;
+  background: #f7b980;
+}
+p {
+  color: #c7bdb6;
+  font-size: 14px;
+}

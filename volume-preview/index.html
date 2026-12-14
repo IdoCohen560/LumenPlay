@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; base-uri 'none'"
+    />
+    <title>Atmosphere · LumenPlay</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <span>LumenPlay / Visual simulation</span><output>Preparing…</output>
+      </header>
+      <h1>Atmosphere</h1>
+      <canvas aria-label="Volume rendering"></canvas>
+      <footer>
+        <select aria-label="Medium" id="medium">
+          <option value="fire">Fire</option>
+          <option value="smoke">Smoke</option>
+          <option value="cloud">Cloud</option>
+          <option value="fog">Fog</option>
+        </select>
+        <select aria-label="Quality" id="tier">
+          <option value="high">High</option>
+          <option value="low">Low</option>
+          <option value="reduced">Reduced</option>
+        </select>
+        <button id="play">Play</button>
+      </footer>
+      <label>Camera <input type="range" min="-180" max="180" id="yaw" /></label>
+      <p>
+        Visual simulation for games only. Do not use to predict fire behavior or
+        assess safety.
+      </p>
+    </main>
+    <script type="module" src="preview.js"></script>
+  </body>
+</html>

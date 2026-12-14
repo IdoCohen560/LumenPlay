@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "shots": [
+    { "level": 1, "at": "0" },
+    { "level": 1, "at": "52" },
+    { "level": 1, "at": "land" },
+    { "level": 2, "at": "bell" },
+    { "level": 3, "at": "finish" }
+  ]
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'"
+    />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Material lab · LumenPlay</title>
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="preview.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>Material lab</h1>
+      <button id="save" disabled>Save JSON</button>
+    </header>
+    <main>
+      <section>
+        <div id="stage">
+          <canvas id="surface" width="640" height="640"></canvas
+          ><canvas id="dust" width="640" height="640"></canvas>
+        </div>
+        <label
+          >Particle age<input
+            type="range"
+            id="tick"
+            disabled
+            min="0"
+            value="32"
+        /></label>
+        <p id="stats"></p>
+        <details>
+          <summary>Compiled shader</summary>
+          <pre></pre>
+        </details>
+      </section>
+      <aside>
+        <h2>Surface graph</h2>
+        <div id="nodes"></div>
+        <h2>Emitter</h2>
+        <div id="emitter"></div>
+        <button id="apply" disabled>Compile & preview</button>
+        <button id="reset" disabled>Reset</button>
+        <p role="status" id="status">Loading graph…</p>
+      </aside>
+    </main>
+  </body>
+</html>

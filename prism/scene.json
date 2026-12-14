@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "prefabs": {
+    "player": {
+      "components": {
+        "tile": {
+          "kind": "player"
+        }
+      }
+    },
+    "goal": {
+      "components": {
+        "tile": {
+          "kind": "goal"
+        }
+      }
+    },
+    "stone": {
+      "components": {
+        "tile": {
+          "kind": "stone"
+        }
+      }
+    },
+    "wall": {
+      "components": {
+        "tile": {
+          "kind": "wall"
+        }
+      }
+    }
+  },
+  "entities": [
+    {
+      "id": "player0",
+      "prefab": "player",
+      "transform": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "goal0",
+      "prefab": "goal",
+      "transform": [
+        1,
+        0,
+        0,
+        1,
+        6,
+        1
+      ]
+    },
+    {
+      "id": "goal1",
+      "prefab": "goal",
+      "transform": [
+        1,
+        0,
+        0,
+        1,
+        5,
+        4
+      ]
+    },
+    {
+      "id": "stone0",
+      "prefab": "stone",
+      "transform": [
+        1,
+        0,
+        0,
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "stone1",
+      "prefab": "stone",
+      "transform": [
+        1,
+        0,
+        0,
+        1,
+        4,
+        3
+      ]
+    },
+    {
+      "id": "wall0",
+      "prefab": "wall",
+      "transform": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "wall1",
+      "prefab": "wall",
+      "transform": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "wall2",
+      "prefab": "wall",
+      "transform": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "wall3",
+      "prefab": "wall",
+      "transform": [
+        1,
+        0,
+        0,
+        1,
+        3,
+        0
+      ]
+    },
+    {
+      "id": "wall4",
+      "prefab": "wall",
+      "transform": [
+        1,
+        0,
+        0,
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "id": "wall6",
+      "prefab": "wall",
+      "transform": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        5
+      ]
+    },
+    {
+      "id": "wall7",
+      "prefab": "wall",
+      "transform": [
+        1,
+        0,
+        0,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "id": "wall8",
+      "prefab": "wall",
+      "transform": [
+        1,
+        0,
+        0,
+        1,
+        7,
+        5
+      ]
+    },
+    {
+      "id": "wall9",
+      "prefab": "wall",
+      "transform": [
+        1,
+        0,
+        0,
+        1,
+        7,
+        4
+      ]
+    },
+    {
+      "id": "wall10",
+      "prefab": "wall",
+      "transform": [
+        1,
+        0,
+        0,
+        1,
+        5,
+        2
+      ]
+    }
+  ]
+}

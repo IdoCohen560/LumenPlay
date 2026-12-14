@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'"
+    />
+    <title>Prism</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <small>PRISM &nbsp; / &nbsp; 01</small>
+          <h1>Prism</h1>
+        </div>
+        <div class="count"><small>MOVES</small><output>00</output></div>
+      </header>
+      <p role="status">Loading the board…</p>
+      <canvas
+        width="800"
+        height="600"
+        tabindex="0"
+        aria-label="Puzzle. Push the amber crystals onto the turquoise rings. Use arrows or swipe."
+      ></canvas>
+      <footer>
+        <div class="tools">
+          <button id="undo">Undo</button><button id="reset">Reset</button
+          ><button id="audio" aria-pressed="false">Sound off</button>
+        </div>
+        <div class="arrows" aria-label="Move">
+          <button data-move="Left" aria-label="Left">←</button>
+          <button data-move="Up" aria-label="Up">↑</button>
+          <button data-move="Down" aria-label="Down">↓</button>
+          <button data-move="Right" aria-label="Right">→</button>
+        </div>
+      </footer>
+      <details>
+        <summary>Settings</summary>
+        <div class="settings">
+          <select id="language" aria-label="Language">
+            <option value="en">English</option>
+            <option value="es">Español</option>
+          </select>
+          <label
+            ><input id="motion" type="checkbox" /><span
+              >Reduce motion</span
+            ></label
+          >
+          <label
+            ><input id="captions" type="checkbox" /><span
+              >Sound captions</span
+            ></label
+          >
+        </div>
+        <fieldset>
+          <legend>Movement keys</legend>
+          <div class="bindings"></div>
+          <button id="defaults" type="button">Restore WASD</button>
+        </fieldset>
+      </details>
+      <div id="cue" role="status"></div>
+      <div id="saveError" role="alert"></div>
+    </main>
+    <script type="module" src="./game.js"></script>
+  </body>
+</html>

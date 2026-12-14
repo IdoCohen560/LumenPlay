@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; base-uri 'none'"
+    />
+    <title>Tidal study · LumenPlay</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header><span>LumenPlay / Water</span><output>Preparing…</output></header>
+      <h1>Tidal study</h1>
+      <section aria-label="Ripple simulation">
+        <canvas width="640" height="640" hidden></canvas>
+        <canvas hidden></canvas>
+        <canvas width="640" height="640" id="spray"></canvas>
+      </section>
+      <footer>
+        <button id="toggle">Pause</button><button id="drop">Add ripple</button>
+        <p>Tap anywhere on the water.</p>
+      </footer>
+    </main>
+    <script type="module" src="preview.js"></script>
+  </body>
+</html>

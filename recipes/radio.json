@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "start": "check",
+  "locale": "en",
+  "media": {
+    "schemaVersion": 1,
+    "provider": "local",
+    "seed": 42,
+    "license": "MIT",
+    "sprites": [],
+    "materials": [],
+    "tracks": [
+      {
+        "id": "signal",
+        "kind": "music",
+        "bpm": 90,
+        "notes": [48, 0, 55, 62, 0, 0, 55, 0]
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "check",
+        "locale": "en",
+        "speaker": "Mara",
+        "text": "Harbor station calling. Do you read me?"
+      },
+      {
+        "id": "check",
+        "locale": "es",
+        "speaker": "Mara",
+        "text": "Aquí la estación del puerto. ¿Me recibes?"
+      },
+      {
+        "id": "relay",
+        "locale": "en",
+        "speaker": "Mara",
+        "text": "Switching to the east relay. Is that better?"
+      },
+      {
+        "id": "relay",
+        "locale": "es",
+        "speaker": "Mara",
+        "text": "Cambio al repetidor del este. ¿Mejor ahora?"
+      },
+      {
+        "id": "weather",
+        "locale": "en",
+        "speaker": "Mara",
+        "text": "The fog is lifting. Which report do you need?"
+      },
+      {
+        "id": "weather",
+        "locale": "es",
+        "speaker": "Mara",
+        "text": "Se disipa la niebla. ¿Qué informe necesitas?"
+      },
+      {
+        "id": "tide",
+        "locale": "en",
+        "speaker": "Mara",
+        "text": "High tide at six. Station out."
+      },
+      {
+        "id": "tide",
+        "locale": "es",
+        "speaker": "Mara",
+        "text": "Pleamar a las seis. Fin de transmisión."
+      },
+      {
+        "id": "light",
+        "locale": "en",
+        "speaker": "Mara",
+        "text": "The lighthouse is back online. Station out."
+      },
+      {
+        "id": "light",
+        "locale": "es",
+        "speaker": "Mara",
+        "text": "El faro vuelve a funcionar. Fin de transmisión."
+      },
+      {
+        "id": "log",
+        "locale": "en",
+        "speaker": "Mara",
+        "text": "Relay test complete. Station out."
+      },
+      {
+        "id": "log",
+        "locale": "es",
+        "speaker": "Mara",
+        "text": "Prueba del repetidor completa. Fin de transmisión."
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "id": "check",
+      "choices": [
+        {
+          "id": "clear",
+          "labels": {
+            "en": "Loud and clear",
+            "es": "Alto y claro"
+          },
+          "to": "weather",
+          "sets": ["signal"],
+          "requires": []
+        },
+        {
+          "id": "repeat",
+          "labels": {
+            "en": "Repeat, please",
+            "es": "Repite, por favor"
+          },
+          "to": "relay",
+          "sets": [],
+          "requires": []
+        }
+      ]
+    },
+    {
+      "id": "relay",
+      "choices": [
+        {
+          "id": "yes",
+          "labels": {
+            "en": "Much better",
+            "es": "Mucho mejor"
+          },
+          "to": "weather",
+          "sets": ["relay"],
+          "requires": []
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "choices": [
+        {
+          "id": "tide",
+          "labels": {
+            "en": "Tide table",
+            "es": "Tabla de mareas"
+          },
+          "to": "tide",
+          "sets": [],
+          "requires": []
+        },
+        {
+          "id": "light",
+          "labels": {
+            "en": "Beacon status",
+            "es": "Estado del faro"
+          },
+          "to": "light",
+          "sets": [],
+          "requires": ["signal"]
+        },
+        {
+          "id": "east",
+          "labels": {
+            "en": "East relay log",
+            "es": "Registro del este"
+          },
+          "to": "log",
+          "sets": [],
+          "requires": ["relay"]
+        }
+      ]
+    },
+    {
+      "id": "tide",
+      "choices": []
+    },
+    {
+      "id": "light",
+      "choices": []
+    },
+    {
+      "id": "log",
+      "choices": []
+    }
+  ]
+}

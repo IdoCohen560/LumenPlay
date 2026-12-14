@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; base-uri 'none'"
+    />
+    <title>Extension preview · LumenPlay</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Extension preview</h1>
+        <span>Recorded frames</span>
+      </header>
+      <canvas
+        width="640"
+        height="360"
+        aria-label="Recorded extension output"
+      ></canvas>
+      <footer>
+        <button>Play</button>
+        <input aria-label="Frame" type="range" min="0" value="0" step="1" />
+        <output></output>
+      </footer>
+    </main>
+    <script type="module" src="preview.js"></script>
+  </body>
+</html>

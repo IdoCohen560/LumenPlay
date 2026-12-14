@@ -83,17 +83,36 @@ export function overlaps(a: Box, b: Box) {
     a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.y + b.h && a.y + a.h > b.y
   );
 }
-// Sweep along X. Reuse scratch storage and keep the caller's order intact.
+// Estimate which axis has fewer candidates from spread relative to box size.
+// Keep the caller's order intact. Pair enumeration order is layout dependent.
 export function collisions<T extends Box>() {
   const sorted: T[] = [];
   return (items: readonly T[], hit: (a: T, b: T) => void) => {
     sorted.length = items.length;
-    for (let i = 0; i < items.length; i++) sorted[i] = items[i];
-    sorted.sort((a, b) => a.x - b.x);
+    let left = Infinity,
+      right = -Infinity,
+      top = Infinity,
+      bottom = -Infinity,
+      width = 0,
+      height = 0;
+    for (let i = 0; i < items.length; i++) {
+      const box = items[i];
+      sorted[i] = box;
+      left = Math.min(left, box.x);
+      right = Math.max(right, box.x);
+      top = Math.min(top, box.y);
+      bottom = Math.max(bottom, box.y);
+      width += box.w;
+      height += box.h;
+    }
+    const vertical = (bottom - top) * width > (right - left) * height;
+    sorted.sort(vertical ? (a, b) => a.y - b.y : (a, b) => a.x - b.x);
     for (let i = 0; i < sorted.length; i++) {
       const a = sorted[i];
-      for (let j = i + 1; j < sorted.length && sorted[j].x < a.x + a.w; j++) {
+      const limit = vertical ? a.y + a.h : a.x + a.w;
+      for (let j = i + 1; j < sorted.length; j++) {
         const b = sorted[j];
+        if ((vertical ? b.y : b.x) >= limit) break;
         if (overlaps(a, b)) hit(a, b);
       }
     }
@@ -106,6 +125,8 @@ export function performanceBudget(target = 60) {
   let seconds = 0,
     count = 0,
     fast = 0,
+    trialFps = 0,
+    cooldown = 0,
     scale = 1,
     fps = 0;
   return {
@@ -119,9 +140,19 @@ export function performanceBudget(target = 60) {
       if (!Number.isFinite(elapsed) || elapsed <= 0) return scale;
       count++;
       seconds += elapsed;
-      if (seconds >= 1) {
+      if (seconds >= 1 - 1e-9) {
         fps = count / seconds;
-        if (fps < target * 0.85) scale = Math.max(0.5, scale - 0.125);
+        // Restore resolution when reducing the pixel count did not improve throughput.
+        if (trialFps && fps < trialFps * 1.04) {
+          scale = Math.min(1, scale + 0.125);
+          cooldown = 12;
+        }
+        trialFps = 0;
+        if (cooldown > 0) cooldown--;
+        else if (fps < target * 0.85 && scale > 0.5) {
+          trialFps = fps;
+          scale -= 0.125;
+        }
         fast = fps >= target * 0.97 ? fast + 1 : 0;
         if (fast >= 4) {
           scale = Math.min(1, scale + 0.125);

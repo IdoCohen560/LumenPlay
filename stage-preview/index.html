@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; base-uri 'none'"
+    />
+    <title>Motion study · LumenPlay</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header><span>LumenPlay / Motion study</span><output></output></header>
+      <section>
+        <canvas aria-label="Character walking uphill"></canvas>
+        <p aria-live="polite"></p>
+      </section>
+      <input
+        type="range"
+        min="0"
+        step=".001"
+        value="0"
+        aria-label="Sequence time"
+      />
+      <footer>
+        <button id="play">Play</button><button id="skip">Skip line</button>
+        <button id="fall">Ragdoll</button><button id="recover">Recover</button>
+        <label><input type="checkbox" /> Reduced physics</label>
+      </footer>
+      <div role="status">Preparing sequence…</div>
+    </main>
+    <script type="module" src="preview.js"></script>
+  </body>
+</html>

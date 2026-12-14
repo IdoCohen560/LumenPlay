@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "size": 96,
+  "tier": "high",
+  "ticks": 180,
+  "splashes": [
+    { "tick": 0, "x": 43, "y": 48, "strength": 1 },
+    { "tick": 24, "x": 57, "y": 31, "strength": -0.9 },
+    { "tick": 48, "x": 30, "y": 59, "strength": 0.8 },
+    { "tick": 86, "x": 51, "y": 53, "strength": 1 }
+  ],
+  "spray": {
+    "seed": 781,
+    "count": 160,
+    "life": 42,
+    "speed": 3.4,
+    "gravity": 0.035,
+    "radius": [1, 2.8, 1.2, 0],
+    "opacity": [0.8, 0.74, 0.3, 0],
+    "color": "#d9fff7"
+  }
+}

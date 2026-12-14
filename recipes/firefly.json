@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "provider": "local",
+  "seed": 42,
+  "license": "MIT",
+  "sprites": [
+    {
+      "id": "wisp",
+      "fps": 6,
+      "pivot": [0.5, 0.5],
+      "palette": {
+        "a": "#68d9c0",
+        "b": "#fff0b1",
+        "c": "#f2a54b",
+        "d": "#26364d"
+      },
+      "frames": [
+        [
+          "........",
+          ".aa..aa.",
+          "aaabbaaa",
+          "..bccb..",
+          "..bddb..",
+          "...cc...",
+          "...bb...",
+          "........"
+        ],
+        [
+          "........",
+          "........",
+          "...bb...",
+          "aabccbaa",
+          "aabddbaa",
+          ".aaccaa.",
+          "...bb...",
+          "........"
+        ]
+      ]
+    },
+    {
+      "id": "gem",
+      "fps": 1,
+      "pivot": [0.5, 0.5],
+      "palette": { "a": "#efffff", "b": "#43cfae", "c": "#3068af" },
+      "frames": [
+        [
+          "........",
+          "...aa...",
+          "..aabb..",
+          ".aaabbb.",
+          ".bbbccc.",
+          "..bbcc..",
+          "...cc...",
+          "........"
+        ]
+      ]
+    }
+  ],
+  "materials": [
+    { "id": "moss", "size": 64, "color": "#55926a", "roughness": 0.78 }
+  ],
+  "tracks": [
+    {
+      "id": "garden",
+      "kind": "music",
+      "bpm": 120,
+      "notes": [60, 64, 67, 72, 69, 67, 64, 62]
+    },
+    { "id": "pickup", "kind": "effect", "bpm": 240, "notes": [81, 88] }
+  ],
+  "dialogue": [
+    {
+      "id": "welcome",
+      "locale": "en",
+      "speaker": "Guide",
+      "text": "Follow the lights."
+    },
+    {
+      "id": "welcome",
+      "locale": "es",
+      "speaker": "Guía",
+      "text": "Sigue las luces."
+    }
+  ]
+}

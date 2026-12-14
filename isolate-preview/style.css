@@ -1,0 +1,46 @@
+body {
+  background: #161c2b;
+  color: #edf7f8;
+  margin: 0;
+  font: 16px system-ui;
+}
+main {
+  width: min(94vw, 850px);
+  margin: 6vh auto;
+}
+header,
+footer {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+h1 {
+  font-size: 1.5rem;
+}
+canvas {
+  display: block;
+  width: 100%;
+  background: #090d18;
+  border-radius: 10px;
+  margin: 1rem 0;
+}
+input {
+  accent-color: #68e2cc;
+  flex: 1;
+}
+button {
+  font: inherit;
+  border: 0;
+  border-radius: 8px;
+  padding: 0.6rem 1.4rem;
+  background: #68e2cc;
+  color: #10192a;
+  cursor: pointer;
+}
+span,
+output {
+  color: #8eefd9;
+  font: 14px monospace;
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "title": "LumenPlay starters",
+  "games": [
+    {
+      "id": "prism",
+      "title": "Prism",
+      "genre": "Puzzle",
+      "description": "Push amber crystals onto the rings. Undo a move or change your keys in Settings."
+    },
+    {
+      "id": "adventure",
+      "title": "Glimmer Post",
+      "genre": "3D adventure",
+      "description": "Choose a delivery route through a moonlit forest. Tap a beacon to guide the courier."
+    },
+    {
+      "id": "platform",
+      "title": "Bellrise",
+      "genre": "Platformer",
+      "description": "Run across the ridges, collect the bells and reach each summit."
+    },
+    {
+      "id": "collect",
+      "title": "Orchard",
+      "genre": "Arcade",
+      "description": "Guide the rabbit with the arrows or tap the meadow to collect apples."
+    },
+    {
+      "id": "turns",
+      "title": "Sunset Crossing",
+      "genre": "Strategy",
+      "description": "Pilot the balloon across the valley. Keep enough fuel to reach your destination."
+    },
+    {
+      "id": "studio",
+      "title": "Sunset Crossing - Scene",
+      "genre": "Interactive story",
+      "description": "Play the animated scene and choose where to fly. This edition has no fuel costs."
+    }
+  ]
+}

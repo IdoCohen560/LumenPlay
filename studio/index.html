@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>LumenPlay Studio</title>
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="studio/editor.js"></script>
+  </head>
+  <body>
+    <header>
+      <strong><b>◈</b> LumenPlay Studio</strong><span id="title"></span
+      ><button id="undo">↶ Undo</button><button id="redo">↷ Redo</button
+      ><button id="load">Review proposal</button
+      ><input
+        id="proposal"
+        hidden
+        type="file"
+        accept=".json,application/json"
+      /><button id="edits">Save edits</button
+      ><button id="save">Project JSON</button
+      ><button class="primary" id="zip">Export site ↓</button>
+    </header>
+    <div id="review" hidden>
+      <div class="bar">
+        <strong>Proposal preview</strong
+        ><button id="accept" class="primary">Accept changes</button
+        ><button id="discard">Discard</button>
+      </div>
+      <div id="summary"></div>
+      <details>
+        <summary>Operations and full diff</summary>
+        <pre id="diff"></pre>
+      </details>
+    </div>
+    <details id="catalog">
+      <summary>Starter templates</summary>
+      <div id="starters"></div>
+    </details>
+    <main>
+      <aside>
+        <h2>Assets</h2>
+        <div id="assets"></div>
+        <h2>Scene</h2>
+        <div id="tree"></div>
+      </aside>
+      <section>
+        <div class="bar">
+          <strong>Viewport</strong><small>960 × 540</small
+          ><button id="preview">Preview</button>
+        </div>
+        <div class="screen">
+          <canvas width="960" height="540"></canvas>
+          <div id="caption"></div>
+          <div id="choices"></div>
+        </div>
+        <div class="bar">
+          <button id="play">Play</button
+          ><input
+            aria-label="Playhead"
+            id="time"
+            type="range"
+            step="any"
+            min="0"
+            value="0"
+          /><output id="clock"></output>
+        </div>
+        <h2>Timeline</h2>
+        <div class="track">
+          <span>Camera</span>
+          <div id="shots"></div>
+        </div>
+        <div class="track">
+          <span>Dialogue</span>
+          <div id="lines"></div>
+        </div>
+        <p id="status" role="status">
+          Drag an asset onto the scene or click to place it at the center.
+        </p>
+      </section>
+      <aside>
+        <h2>Inspector</h2>
+        <nav>
+          <button id="object">Object</button><button id="motion">Motion</button
+          ><button id="talk">Dialogue</button>
+        </nav>
+        <div id="transform">
+          <h3 id="selected"></h3>
+          <label>Parent<select id="parent"></select></label>
+          <div class="pair">
+            <label>X<input id="x" type="number" /></label
+            ><label>Y<input id="y" type="number" /></label>
+            <label>Scale X<input id="sx" type="number" step=".1" /></label
+            ><label>Scale Y<input id="sy" type="number" step=".1" /></label>
+          </div>
+          <label>Rotation (degrees)<input id="angle" type="number" /></label
+          ><button id="update" class="primary">Apply transform</button
+          ><button id="remove">Remove subtree</button>
+        </div>
+        <div id="key" hidden>
+          <h3>Camera & animation</h3>
+          <div class="pair">
+            <label>Pan X<input id="cx" type="number" /></label
+            ><label>Pan Y<input id="cy" type="number" /></label>
+          </div>
+          <label>Zoom<input type="number" id="zoom" step=".05" /></label
+          ><label>Light<input type="number" id="light" step=".1" /></label
+          ><label>Pose<input type="number" id="pose" step=".1" /></label
+          ><label><input type="checkbox" id="cut" /> Cut at playhead</label
+          ><button id="set" class="primary">Set keyframe</button>
+        </div>
+        <div id="dialog" hidden>
+          <h3>Caption</h3>
+          <label>Line ID<input id="line" maxlength="32" /></label
+          ><label>Text<input id="text" maxlength="180" /></label
+          ><label
+            >Duration (seconds)<input
+              type="number"
+              id="length"
+              step=".1"
+              value="1" /></label
+          ><button id="write">Set at playhead</button>
+          <h3>Choice</h3>
+          <label>From<select id="from"></select></label
+          ><label>Jump to<select id="to"></select></label
+          ><label>Label<input id="label" maxlength="64" /></label
+          ><button class="primary" id="branch">Add choice</button>
+          <p id="links"></p>
+        </div>
+      </aside>
+    </main>
+  </body>
+</html>

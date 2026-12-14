@@ -1,12 +1,128 @@
 {
   "name": "lumenplay",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
+    },
+    "./scene": {
+      "types": "./dist/scene.d.ts",
+      "import": "./dist/scene.js"
+    },
+    "./systems": {
+      "types": "./dist/systems.d.ts",
+      "import": "./dist/systems.js"
+    },
+    "./player": {
+      "types": "./dist/player.d.ts",
+      "import": "./dist/player.js"
+    },
+    "./assets": {
+      "types": "./dist/assets.d.ts",
+      "import": "./dist/assets.js"
+    },
+    "./media": {
+      "types": "./dist/media.d.ts",
+      "import": "./dist/media.js"
+    },
+    "./texture": {
+      "types": "./dist/texture.d.ts",
+      "import": "./dist/texture.js"
+    },
+    "./render": {
+      "types": "./dist/render.d.ts",
+      "import": "./dist/render.js"
+    },
+    "./motion": {
+      "types": "./dist/motion.d.ts",
+      "import": "./dist/motion.js"
+    },
+    "./tiles": {
+      "types": "./dist/tiles.d.ts",
+      "import": "./dist/tiles.js"
+    },
+    "./physics": {
+      "types": "./dist/physics.d.ts",
+      "import": "./dist/physics.js"
+    },
+    "./landscape": {
+      "types": "./dist/landscape.d.ts",
+      "import": "./dist/landscape.js"
+    },
+    "./shaders": {
+      "types": "./dist/shaders.d.ts",
+      "import": "./dist/shaders.js"
+    },
+    "./forest": {
+      "types": "./dist/forest.d.ts",
+      "import": "./dist/forest.js"
+    },
+    "./water": {
+      "types": "./dist/water.d.ts",
+      "import": "./dist/water.js"
+    },
+    "./effects": {
+      "types": "./dist/effects.d.ts",
+      "import": "./dist/effects.js"
+    },
+    "./volume": {
+      "types": "./dist/volume.d.ts",
+      "import": "./dist/volume.js"
+    },
+    "./audio": {
+      "types": "./dist/audio.d.ts",
+      "import": "./dist/audio.js"
+    },
+    "./dialogue": {
+      "types": "./dist/dialogue.d.ts",
+      "import": "./dist/dialogue.js"
+    },
+    "./rig": {
+      "types": "./dist/rig.d.ts",
+      "import": "./dist/rig.js"
+    },
+    "./cinema": {
+      "types": "./dist/cinema.d.ts",
+      "import": "./dist/cinema.js"
+    },
+    "./constraints": {
+      "types": "./dist/constraints.d.ts",
+      "import": "./dist/constraints.js"
+    },
+    "./stage": {
+      "types": "./dist/stage.d.ts",
+      "import": "./dist/stage.js"
+    },
+    "./navigation": {
+      "types": "./dist/navigation.d.ts",
+      "import": "./dist/navigation.js"
+    },
+    "./behavior": {
+      "types": "./dist/behavior.d.ts",
+      "import": "./dist/behavior.js"
+    },
+    "./network": {
+      "types": "./dist/network.d.ts",
+      "import": "./dist/network.js"
+    },
+    "./visibility": {
+      "types": "./dist/visibility.d.ts",
+      "import": "./dist/visibility.js"
+    },
+    "./sequencer": {
+      "types": "./dist/sequencer.d.ts",
+      "import": "./dist/sequencer.js"
+    },
+    "./embed": {
+      "types": "./dist/embed.d.ts",
+      "import": "./dist/embed.js"
+    },
+    "./platform": {
+      "types": "./dist/platform.d.ts",
+      "import": "./dist/platform.js"
     }
   },
   "files": [
@@ -17,13 +133,26 @@
     "assets": "python3 assets.py",
     "dev": "npm run build && node server.mjs",
     "test": "npm run build && node --test tests/*.mjs",
-    "create": "npm run build && node create.mjs"
+    "create": "npm run build && node create.mjs",
+    "lumen": "node cli/lumen.mjs",
+    "release:matrix": "node release/matrix.mjs",
+    "release:agents": "node release/agents.mjs",
+    "release:kit": "npm run build && node release/check.mjs --kit",
+    "release:check": "npm run build && node release/check.mjs"
   },
   "devDependencies": {
+    "@dimforge/rapier2d-compat": "0.19.3",
+    "@dimforge/rapier3d-compat": "0.19.3",
+    "@jitl/quickjs-wasmfile-release-sync": "0.32.0",
+    "@webgpu/types": "0.1.60",
+    "fflate": "0.8.4",
+    "gltf-validator": "2.0.0-dev.3.10",
     "playwright": "1.59.1",
     "prettier": "3.6.2",
+    "quickjs-emscripten-core": "0.32.0",
     "three": "0.185.1",
-    "typescript": "5.9.3"
+    "typescript": "5.9.3",
+    "ws": "8.23.2"
   },
   "license": "MIT",
   "description": "Composable TypeScript game runtime for Canvas, WebGL and custom renderers"

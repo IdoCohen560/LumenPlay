@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "provider": "local",
+  "seed": 42,
+  "license": "MIT",
+  "sprites": [],
+  "materials": [],
+  "tracks": [
+    {
+      "id": "garden",
+      "kind": "music",
+      "bpm": 120,
+      "notes": [60, 64, 67, 72, 69, 67, 64, 62]
+    },
+    {
+      "id": "pickup",
+      "kind": "effect",
+      "bpm": 240,
+      "notes": [81, 88]
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "welcome",
+      "locale": "en",
+      "speaker": "Guide",
+      "text": "Follow the lights."
+    },
+    {
+      "id": "welcome",
+      "locale": "es",
+      "speaker": "Guía",
+      "text": "Sigue las luces."
+    },
+    {
+      "id": "welcome",
+      "locale": "ja",
+      "speaker": "ガイド",
+      "text": "光を追ってください。"
+    }
+  ],
+  "voice": {
+    "provider": "espeak-ng",
+    "source": "Original LumenPlay example text, synthetic eSpeak NG voices",
+    "license": "MIT",
+    "permission": "authorized"
+  }
+}

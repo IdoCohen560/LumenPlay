@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; frame-src 'self'; script-src 'self'; style-src 'self'; base-uri 'none'"
+    />
+    <title>Website integration · LumenPlay</title>
+    <link rel="stylesheet" href="host.css" />
+    <script type="module" src="host.js"></script>
+  </head>
+  <body>
+    <h1>Website integration</h1>
+    <label>Host keyboard input <input id="notes" autocomplete="off" /></label>
+    <button id="mount">Mount games</button
+    ><button id="remove">Remove games</button>
+    <a href="away.html">Leave page</a>
+    <p>
+      Type here, play each game, then return to the input. Enable sound in
+      Prism. Remove both games and check the host again.
+    </p>
+    <section aria-label="Remount exercise">
+      <button id="batch">Warm up</button>
+      <button id="stop" disabled>Stop</button>
+      <output id="progress" role="status"
+        >Warm up once before measuring.</output
+      >
+    </section>
+    <main></main>
+  </body>
+</html>

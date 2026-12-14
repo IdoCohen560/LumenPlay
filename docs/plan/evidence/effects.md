@@ -1,0 +1,10 @@
+# Compute and effects checks · 2026-12-12
+
+Run `npm run build` and `node --test tests/water.mjs tests/effects.mjs tests/volume.mjs`. [Recipes and integration](../../effects.md) document the limits.
+
+- R06. The [water test](../../../tests/water.mjs) exercises Chromium WebGPU compute and a full-screen render. The first headless configuration obtained a device but could not create a swap chain. Software Vulkan with SwiftShader fixed presentation. The test requires WebGPU before forcing actual device destruction in both tiers. It checks CPU recovery, missing-adapter fallback and visible pixel changes with the spray overlay hidden.
+- PH06 and FX04. On a 41 × 41 grid the maximum absolute component difference across GPU and CPU samples was 8.57e-8 against a 1e-5 limit. After 13 uncheckpointed steps and device loss the next CPU step stayed within 8.39e-8. Separate tests check a resting grid, first impulse, symmetry, fixed edges, decay for 600 ticks and rejection of nonfinite or excessive values. The low tier and missing-adapter path select simple shading. The browser also draws the particle overlay.
+- FX01. [Particle tests](../../../tests/effects.mjs) compare seeded replays, edit curves independently of position and measure coverage for 90 repeated bursts per tier using an independent pixel counter. The bundled preset emitted 128 on low and 160 on high. Peak overlapping bounds reached six and 24. Both pools emptied after one lifetime. Invalid counts, coordinates, media and user shader fields were rejected before export.
+- FX03. [Volume tests](../../../tests/volume.mjs) compare an 80 × 80 fixed view of four media. Repeats matched exactly. Mean absolute RGB channel differences from high ranged from 0.24 to 3.94 on low and 2.57 to 19.22 on reduced, within limits of 15 and 35 on the 0–255 scale. Each scene changed with time and yaw. The exported inspector paused and dropped to 160 pixels on reduced motion.
+
+Software-rendered desktop checks establish functional behavior. Hardware frame times, phone power consumption and physical accuracy are outside the evidence.

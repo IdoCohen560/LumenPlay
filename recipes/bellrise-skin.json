@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "scenes": [
+    {
+      "sky": ["#111649", "#306aaa", "#78edd4"],
+      "sun": "#c3ffec",
+      "ridges": ["#235da1", "#204b80", "#162659"],
+      "trees": "#111b40",
+      "stone": ["#12203d", "#1b3054", "#244573"],
+      "grass": ["#218a94", "#85ffe6"],
+      "bell": "#ffdb52"
+    },
+    {
+      "sky": ["#201046", "#8956bd", "#efaaea"],
+      "sun": "#fff4c6",
+      "ridges": ["#904099", "#462c89", "#352258"],
+      "trees": "#201339",
+      "stone": ["#241e45", "#37275a", "#4f3773"],
+      "grass": ["#9f69c9", "#ffcaff"],
+      "bell": "#ffeb66"
+    },
+    {
+      "sky": ["#172444", "#1a8687", "#ffd567"],
+      "sun": "#ffe6a0",
+      "ridges": ["#586582", "#1c4353", "#103b42"],
+      "trees": "#0e2739",
+      "stone": ["#102a39", "#1a4043", "#22545a"],
+      "grass": ["#55a080", "#c7ff9a"],
+      "bell": "#ffd146"
+    }
+  ],
+  "sprite": {
+    "id": "sunbird",
+    "fps": 10,
+    "pivot": [0.5, 1],
+    "palette": {
+      "o": "#201332",
+      "y": "#ffce32",
+      "w": "#fff6bb",
+      "r": "#ff6a28",
+      "c": "#d3ffff",
+      "a": "#21d6df",
+      "v": "#11617a"
+    },
+    "frames": [
+      [
+        "................",
+        ".....oo....oo...",
+        ".....oyo..oyo...",
+        ".....oyyyyyo....",
+        "....oywwyyyyo...",
+        "....oyywwyyyyo..",
+        "....oyvvooovvo..",
+        "....oyvcowocvo..",
+        "....oyvvooovvo..",
+        "..ooooovvvvvorro",
+        "..occcaoyyyooro.",
+        ".oaaaavowwwyo...",
+        ".ooooooyyyyo....",
+        "......orrrro....",
+        ".......ooooo....",
+        "......orrorro..."
+      ],
+      [
+        "................",
+        ".....oo....oo...",
+        ".....oyo..oyo...",
+        ".....oyyyyyo....",
+        "....oywwyyyyo...",
+        "....oyywwyyyyo..",
+        "....oyvvooovvo..",
+        "....oyvvovovvo..",
+        "....oyvvooovvo..",
+        "..ooooovvvvvorro",
+        "..occcaoyyyooro.",
+        ".oaaaavowwwyo...",
+        ".ooooooyyyyo....",
+        "......orrrro....",
+        ".......ooooo....",
+        "......orrorro..."
+      ],
+      [
+        "................",
+        ".....oo....oo...",
+        ".....oyo..oyo...",
+        ".....oyyyyyo....",
+        "....oywwyyyyo...",
+        "....oyywwyyyyo..",
+        "....oyvvooovvo..",
+        "....oyvcowocvo..",
+        "....oyvvooovvo..",
+        "..ooooovvvvvorro",
+        "..occcaoyyyooro.",
+        ".oaaaavowwwyo...",
+        ".ooooooyyyyo....",
+        "......oorrrooo..",
+        ".....oroooo.oro.",
+        "....ooo......oo."
+      ],
+      [
+        "................",
+        "................",
+        ".....oo....oo...",
+        ".....oyo..oyo...",
+        ".....oyyyyyo....",
+        "....oywwyyyyo...",
+        "....oyywwyyyyo..",
+        "....oyvvooovvo..",
+        "....oyvcowocvo..",
+        "....oyvvooovvo..",
+        "..ooooovvvvvorro",
+        "..occcaoyyyooro.",
+        ".oaaaavowwwyo...",
+        ".ooooooyyyyo....",
+        "......ooooro....",
+        ".......oorro...."
+      ],
+      [
+        ".....oo....oo...",
+        ".....oyo..oyo...",
+        ".....oyyyyyo....",
+        "....oywwyyyyo...",
+        "oo..oyywwyyyyo..",
+        "oco.oyvvooovvo..",
+        "ocaooyvcowocvo..",
+        ".ocaoyvvooovvo..",
+        "..ovaovvvvvvorro",
+        "..ooooywyyyooro.",
+        "...oyoywwwwyo...",
+        "....ooyyyyyo....",
+        "......orrrro....",
+        "......ooooo.oo..",
+        ".....oro....oro.",
+        "....ooo......oo."
+      ],
+      [
+        "................",
+        ".....oo....oo...",
+        ".....oyo..oyo...",
+        ".....oyyyyyo....",
+        "....oywwyyyyo...",
+        "....oyywwyyyyo..",
+        "oooooyvvooovvo..",
+        "occaoyvcowocvo..",
+        ".oaaaovvooovvo..",
+        "..ovvovvvvvvorro",
+        "..ooooywyyyooro.",
+        "...oyoywwwwyo...",
+        "....ooyyyyyo....",
+        "......orrrro....",
+        ".......ooooo....",
+        "......orrorro..."
+      ]
+    ]
+  },
+  "clips": {
+    "idle": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0],
+    "run": [2, 0, 3, 0],
+    "rise": [4],
+    "fall": [5]
+  }
+}

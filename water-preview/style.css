@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  background: #061821;
+  color: #e2fcf8;
+  font: 16px system-ui;
+}
+main {
+  width: min(92vw, 67vh, 680px);
+  margin: 5vh auto;
+}
+header,
+footer {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+header {
+  font: 13px monospace;
+  justify-content: space-between;
+  color: #82eadd;
+}
+h1 {
+  font: italic clamp(2rem, 5vh, 4rem) Georgia;
+  margin: 1rem 0;
+}
+section {
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 1rem;
+  cursor: crosshair;
+}
+canvas {
+  width: 100%;
+  height: 100%;
+}
+footer {
+  margin: 1rem 0;
+}
+p {
+  font-size: 14px;
+  margin-left: auto;
+}
+button {
+  font: inherit;
+  border: none;
+  background: #a1f1e5;
+  color: #061821;
+  border-radius: 2rem;
+  padding: 0.6rem 1rem;
+  cursor: pointer;
+}
+section {
+  position: relative;
+}
+#spray {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}

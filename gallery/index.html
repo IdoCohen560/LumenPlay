@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; frame-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; object-src 'none'"
+    />
+    <title>Game library</title>
+    <link rel="stylesheet" href="./gallery.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <span class="brand"><i aria-hidden="true"></i> Game library</span
+        ><span id="count" role="status"></span>
+      </header>
+      <h1>Loading games…</h1>
+      <div id="filters" role="group" aria-label="Filter by genre"></div>
+      <div id="games"></div>
+      <footer>Built with LumenPlay</footer>
+    </main>
+    <dialog aria-labelledby="name">
+      <div class="bar">
+        <button id="back">← Library</button><strong id="name"></strong
+        ><button id="restart">Restart ↻</button>
+      </div>
+      <div id="slot"></div>
+    </dialog>
+    <script type="module" src="./gallery.js"></script>
+  </body>
+</html>

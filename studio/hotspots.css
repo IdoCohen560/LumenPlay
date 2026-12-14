@@ -1,0 +1,38 @@
+/* Anchor each action's second hit area to the lower edge of the canvas.
+   Keep a single focus stop and accessible name per action. */
+main {
+  container-type: inline-size;
+}
+section {
+  position: relative;
+}
+@container (min-width: 300px) {
+  nav kbd {
+    display: inline-block;
+  }
+  nav button[data-action]::after {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    display: grid;
+    place-items: center;
+    box-sizing: border-box;
+    width: 44px;
+    height: 44px;
+    border: 2px solid #fff4d6;
+    border-radius: 50%;
+    color: #fff4d6;
+    background: #211d36;
+    box-shadow:
+      0 0 0 3px #231f3866,
+      0 3px 12px #160d3099;
+    font:
+      bold 18px system-ui,
+      sans-serif;
+  }
+  nav button[data-action]:is(:hover, :focus-visible)::after {
+    background: #ffcb8e;
+    border-color: #211d36;
+    color: #211d36;
+    outline: 3px solid #90f8e0;
+  }
+}

@@ -14,16 +14,24 @@ export function clock(update, hz = 60) {
         return debt / step;
     };
 }
-export function loop(update, draw, onActive = (active) => { }, hz = 60) {
+export function loop(update, draw, onActive = (active) => { }, hz = 60, measure) {
     const tick = clock(update, hz);
     let id = 0, last, enabled = false, active = false, dead = false;
     function frame(now) {
         if (!active)
             return;
         const elapsed = last === undefined ? 0 : (now - last) / 1000;
+        const begin = measure ? performance.now() : 0;
         const alpha = tick(elapsed);
+        const updated = measure ? performance.now() : 0;
         last = now;
         draw(alpha, elapsed);
+        measure?.({
+            updateMs: updated - begin,
+            drawMs: performance.now() - updated,
+            droppedMs: Math.max(0, elapsed - 5 / hz) * 1000,
+            elapsedMs: elapsed * 1000,
+        });
         if (active)
             id = requestAnimationFrame(frame);
     }

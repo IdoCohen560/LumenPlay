@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; base-uri 'none'"
+    />
+    <title>Fir valley · LumenPlay</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Fir valley</h1>
+        <span>Terrain inspector</span>
+      </header>
+      <canvas aria-label="Forest route"></canvas>
+      <nav>
+        <button id="prev">Previous</button><output>Preparing…</output
+        ><button id="next">Next</button>
+      </nav>
+      <label><input type="checkbox" checked /> Cull trees</label>
+      <p role="status"></p>
+    </main>
+    <script type="module" src="preview.js"></script>
+  </body>
+</html>

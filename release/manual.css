@@ -1,0 +1,42 @@
+/* On a touch screen, moving the page after starting can collapse the browser
+   toolbar and resize the viewport. Cover the setup form without scrolling. */
+body.recording {
+  overflow: hidden;
+}
+body.recording #fixture {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 64px 8px 8px;
+  background: #142039;
+}
+body.recording #fixture iframe {
+  height: min(72vh, 760px, calc(100dvh - 80px));
+}
+body.recording > div {
+  position: fixed;
+  z-index: 1;
+  inset: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+#cancel:enabled + #save {
+  display: none;
+}
+#cancel:enabled {
+  min-height: 44px;
+  min-width: 76px;
+  color: #142039;
+  background: #79e9cd;
+  border: none;
+}
+/* Leave room inside the game for its title, score and wrapped instructions. */
+@media (max-height: 695px) {
+  body.recording #fixture iframe {
+    width: min(100%, max(270px, calc((100dvh - 188px) * 1.86)));
+    height: min(500px, calc(100dvh - 72px));
+  }
+}

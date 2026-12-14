@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; frame-src 'self'; connect-src 'self'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Device check · LumenPlay</title>
+    <link rel="stylesheet" href="host.css" />
+    <script type="module" src="device.js"></script>
+  </head>
+  <body>
+    <h1>Orchard device check</h1>
+    <p>
+      Keep this tab visible and the window size fixed. The rabbit moves
+      automatically. Reports stay on this device.
+    </p>
+    <form>
+      <label
+        >Device and OS
+        <input
+          name="device"
+          required
+          maxlength="100"
+          placeholder="Model and OS version"
+      /></label>
+      <label
+        >Environment
+        <select name="kind">
+          <option>headless</option>
+          <option>emulated</option>
+          <option>desktop</option>
+          <option>phone</option>
+        </select></label
+      >
+      <label
+        >Power mode <input name="power" maxlength="50" value="unknown"
+      /></label>
+      <label>GPU <input name="gpu" maxlength="90" value="unknown" /></label>
+      <label
+        >Display Hz
+        <input
+          name="refreshHz"
+          type="number"
+          min="1"
+          max="600"
+          placeholder="Unknown"
+      /></label>
+      <label
+        >Network
+        <select name="network">
+          <option>local</option>
+          <option value="shaped">10/2 Mbps · 80 ms</option>
+          <option>other</option>
+        </select></label
+      >
+      <label
+        >Hardware class
+        <select name="tier">
+          <option>unknown</option>
+          <option>constrained</option>
+          <option>mid-tier</option>
+          <option>modern</option>
+        </select></label
+      >
+      <label
+        >Target Hz
+        <select name="hz">
+          <option>60</option>
+          <option>30</option>
+          <option>120</option>
+        </select></label
+      >
+      <label
+        >Cache
+        <select name="cache">
+          <option>cold</option>
+          <option>warm</option>
+          <option>unknown</option>
+        </select></label
+      >
+      <label
+        >Duration
+        <select name="run">
+          <option value="full">10 s warmup + 5 minutes</option>
+          <option value="smoke">1 s warmup + 3 seconds</option>
+        </select></label
+      >
+      <label
+        >Loop instrumentation
+        <select name="meter">
+          <option value="on">On</option>
+          <option value="off">Off</option>
+        </select></label
+      >
+      <button>Start</button>
+    </form>
+    <div>
+      <button id="cancel" disabled>Stop</button
+      ><button id="save" disabled>Download JSON</button
+      ><output role="status">Ready</output>
+    </div>
+    <section id="fixture"></section>
+    <pre></pre>
+  </body>
+</html>

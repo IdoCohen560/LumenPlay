@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "gravity": [0, -9.81],
+  "hz": 60,
+  "ticks": 180,
+  "bodies": [
+    {
+      "id": "ground",
+      "kind": "fixed",
+      "shape": "box",
+      "position": [0, -0.5],
+      "size": [12, 1],
+      "friction": 0.7
+    },
+    {
+      "id": "gate",
+      "kind": "fixed",
+      "shape": "box",
+      "size": [3, 0.1],
+      "position": [0, 2],
+      "sensor": true
+    },
+    {
+      "id": "orb",
+      "kind": "dynamic",
+      "shape": "ball",
+      "position": [0, 4],
+      "size": [0.25],
+      "bounce": 0.4,
+      "continuous": true
+    }
+  ],
+  "joints": [],
+  "commands": [
+    { "tick": 5, "body": "orb", "action": "impulse", "value": [0.06, 0] }
+  ],
+  "watch": ["orb"],
+  "samples": [1, 30, 60, 120, 180],
+  "rays": [{ "origin": [4, 3], "direction": [0, -1], "distance": 10 }]
+}

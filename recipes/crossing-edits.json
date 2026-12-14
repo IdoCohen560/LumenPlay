@@ -1,0 +1,27 @@
+{
+  "base": "sha256:b6907310d25ff48dbff7465f2f33a45767069ee80299da64d9f314ce064eaec4",
+  "sources": [
+    {
+      "start": 0,
+      "count": 2,
+      "author": "LumenPlay sample",
+      "summary": "Place a marker and offer a shortcut to the ridge.",
+      "costUsdMicros": 0
+    }
+  ],
+  "ops": [
+    {
+      "op": "place",
+      "id": "beacon",
+      "asset": "crystal",
+      "x": 740,
+      "y": 235
+    },
+    {
+      "op": "branch",
+      "from": "wind",
+      "to": "ridge",
+      "label": "Head west"
+    }
+  ]
+}

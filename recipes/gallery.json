@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "title": "Mountain collection",
+  "games": [
+    {
+      "id": "bells",
+      "title": "Bellrise",
+      "genre": "Platform",
+      "description": "Collect twelve bells across three ridges and light the shrines."
+    },
+    {
+      "id": "scored",
+      "title": "Bellrise · Sunbird",
+      "genre": "Platform",
+      "description": "Play the same route with a new character, a cooler palette and a new score."
+    }
+  ]
+}

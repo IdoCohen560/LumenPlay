@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "end",
+      "path": "media/end.wav",
+      "origin": "LumenPlay assets.py / FFmpeg Flite SLT",
+      "license": "LumenPlay demo distribution",
+      "dependencies": []
+    },
+    {
+      "id": "half",
+      "path": "media/half.wav",
+      "origin": "LumenPlay assets.py / FFmpeg Flite SLT",
+      "license": "LumenPlay demo distribution",
+      "dependencies": []
+    },
+    {
+      "id": "kite",
+      "path": "media/kite.png",
+      "origin": "LumenPlay assets.py",
+      "license": "LumenPlay demo distribution",
+      "dependencies": []
+    },
+    {
+      "id": "lines",
+      "path": "media/lines.json",
+      "origin": "LumenPlay assets.py",
+      "license": "LumenPlay demo distribution",
+      "dependencies": [
+        "start",
+        "half",
+        "end"
+      ]
+    },
+    {
+      "id": "ping",
+      "path": "media/ping.wav",
+      "origin": "LumenPlay assets.py",
+      "license": "LumenPlay demo distribution",
+      "dependencies": []
+    },
+    {
+      "id": "score",
+      "path": "media/score.wav",
+      "origin": "LumenPlay assets.py",
+      "license": "LumenPlay demo distribution",
+      "dependencies": []
+    },
+    {
+      "id": "start",
+      "path": "media/start.wav",
+      "origin": "LumenPlay assets.py / FFmpeg Flite SLT",
+      "license": "LumenPlay demo distribution",
+      "dependencies": []
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "patterns": [
+    {
+      "wave": "triangle",
+      "bpm": 108,
+      "subdivisions": 2,
+      "gain": 3,
+      "durationMs": 440,
+      "steps": [[50, 57], [62], [], [66], [52, 59], [64], [69], [66]]
+    },
+    {
+      "wave": "sine",
+      "bpm": 121,
+      "subdivisions": 2,
+      "gain": 3,
+      "durationMs": 390,
+      "steps": [[55, 62], [67], [71], [74], [57, 64], [69], [], [76]]
+    },
+    {
+      "wave": "triangle",
+      "bpm": 144,
+      "subdivisions": 2,
+      "gain": 2,
+      "durationMs": 320,
+      "steps": [
+        [59, 66],
+        [71],
+        [74],
+        [78],
+        [55, 62],
+        [67],
+        [71],
+        [74],
+        [57, 64],
+        [69],
+        [73],
+        [76],
+        [62, 69],
+        [74],
+        [78],
+        [81]
+      ]
+    }
+  ],
+  "effects": {
+    "jump": { "wave": "triangle", "note": 69, "gain": 9, "durationMs": 135 },
+    "land": { "wave": "sine", "note": 43, "gain": 5, "durationMs": 90 },
+    "fall": { "wave": "sawtooth", "note": 36, "gain": 4, "durationMs": 310 },
+    "bell": { "wave": "sine", "note": 88, "gain": 10, "durationMs": 540 },
+    "checkpoint": {
+      "wave": "triangle",
+      "note": 78,
+      "gain": 9,
+      "durationMs": 370
+    },
+    "finish": { "wave": "sine", "note": 86, "gain": 11, "durationMs": 860 }
+  }
+}

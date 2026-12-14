@@ -1,0 +1,150 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  color: #fff2dd;
+  font:
+    16px/1.45 system-ui,
+    sans-serif;
+  background: radial-gradient(ellipse at 50% 5%, #392748, #100f21 72%);
+  padding: 16px;
+}
+main {
+  width: min(100%, 930px, max(620px, calc(165svh - 535px)));
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+header,
+#meters,
+nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+header {
+  margin-bottom: 16px;
+}
+h1 {
+  font:
+    italic bold clamp(25px, 4vw, 40px) / 1.12 Georgia,
+    serif;
+  letter-spacing: -0.035em;
+  margin: 0 auto 0 0;
+}
+button {
+  cursor: pointer;
+  background: #231f38;
+  color: inherit;
+  border: 1px solid #534463;
+  border-radius: 10px;
+  min-height: 44px;
+  font: 600 14px system-ui;
+  padding: 10px 15px;
+  transition: background 0.15s;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+button:focus-visible {
+  outline: 3px solid #90f8e0;
+  outline-offset: 3px;
+}
+button:hover {
+  background: #433054;
+}
+canvas {
+  display: block;
+  width: 100%;
+  border-radius: 16px 16px 0 0;
+  image-rendering: pixelated;
+}
+section {
+  border-radius: 0 0 16px 16px;
+  background: #211d36;
+  padding: 20px clamp(16px, 3vw, 32px) 24px;
+}
+#meters {
+  color: #ffc994;
+  font: 600 13px/1.45 system-ui;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  gap: 8px 24px;
+}
+#meters b {
+  margin-left: 7px;
+  letter-spacing: normal;
+  color: #fff2dd;
+  font-variant-numeric: tabular-nums;
+}
+h2 {
+  font:
+    bold clamp(24px, 3vw, 30px) / 1.2 Georgia,
+    serif;
+  letter-spacing: -0.02em;
+  margin: 12px 0 4px;
+}
+[data-outcome="win"] h2 {
+  color: #94f2cb;
+}
+p {
+  margin: 0 0 18px;
+  color: #d5cde4;
+  max-width: 68ch;
+}
+nav button {
+  font-size: 15px;
+  flex: 1 1 auto;
+  background: #ffcb8e;
+  color: #321e3b;
+  border: none;
+}
+nav button:hover {
+  background: #ffe0b7;
+}
+kbd {
+  margin-right: 10px;
+  padding: 2px 6px;
+  background: #5123481f;
+  border-radius: 5px;
+}
+small:not(:empty) {
+  display: block;
+  margin-top: 12px;
+}
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+  header {
+    gap: 6px;
+  }
+  header button {
+    font-size: 12px;
+    padding: 8px;
+  }
+  h1 {
+    font-size: 23px;
+  }
+  nav {
+    gap: 8px;
+  }
+  nav button {
+    flex-basis: 100%;
+  }
+  kbd {
+    display: none;
+  }
+  #meters {
+    gap: 6px 16px;
+    font-size: 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  button {
+    transition: none;
+  }
+}

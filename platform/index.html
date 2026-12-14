@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta
+    name="viewport"
+    content="width=device-width,initial-scale=1,viewport-fit=cover"
+  />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none';script-src 'self';style-src 'self';connect-src 'self';base-uri 'none';object-src 'none'"
+  />
+  <title>Platform game</title
+  ><link rel="stylesheet" href="./game.css" />
+  <body>
+    <main>
+      <header>
+        <h1></h1>
+        <div class="actions">
+          <button id="sound" aria-pressed="false">Sound off</button
+          ><button id="reset" aria-label="Restart level">↻</button>
+        </div>
+      </header>
+      <section>
+        <canvas
+          width="960"
+          height="520"
+          tabindex="0"
+          aria-label="Collect every golden bell and reach the shrine. Move with left and right. Hold Space to jump higher."
+        ></canvas>
+        <div id="card" hidden>
+          <small id="result"></small>
+          <h2></h2>
+          <button id="next">Continue</button>
+        </div>
+      </section>
+      <div id="status" role="status">
+        <span id="level"></span><span id="score"></span>
+      </div>
+      <footer>
+        <div>
+          <button id="left" aria-label="Move left">←</button
+          ><button id="right" aria-label="Move right">→</button>
+        </div>
+        <span>Collect the bells · Reach the shrine</span
+        ><button id="jump">Jump ↑</button>
+      </footer>
+      <p>
+        Move with ← → or A D &nbsp;·&nbsp; Hold Space to jump higher
+        &nbsp;·&nbsp; R to retry
+      </p>
+    </main>
+    <script type="module" src="./game.js"></script>
+  </body>
+</html>

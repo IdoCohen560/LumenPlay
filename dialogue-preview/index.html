@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; base-uri 'none'"
+    />
+    <title>Dialogue inspector · LumenPlay</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <strong>LumenPlay / Dialogue inspector</strong>
+        <label
+          >Language
+          <select id="locale"></select
+        ></label>
+      </header>
+      <article>
+        <div><span id="node"></span><span id="sound" role="status"></span></div>
+        <h1></h1>
+        <p id="caption" aria-live="polite"></p>
+        <nav aria-label="Responses"></nav>
+      </article>
+      <footer>
+        <button id="listen">Play audio</button>
+        <button id="skip">Skip voice</button>
+        <button id="save">Save</button>
+        <button id="restore">Restore</button>
+        <button id="reset">Restart</button>
+      </footer>
+      <output></output>
+      <p id="notice" role="status"></p>
+    </main>
+    <script type="module" src="preview.js"></script>
+  </body>
+</html>

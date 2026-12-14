@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; base-uri 'none'"
+    />
+    <title>Route inspector · LumenPlay</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Route inspector</h1>
+        <output></output>
+      </header>
+      <div class="panels">
+        <section>
+          <canvas
+            width="1020"
+            height="540"
+            aria-label="Baked regions, dynamic gates and NPC path"
+          ></canvas>
+          <nav>
+            <button id="prev">Back</button><button id="next">Step</button>
+            <input aria-label="Tick" type="range" min="0" step="1" value="0" />
+          </nav>
+          <p id="legend">
+            ● Agent　 <b>◆ Target</b>　 <span>◎ Sound</span>　
+            <em>▧ Closed gate</em>
+          </p>
+          <article aria-live="polite">
+            <h2></h2>
+            <p id="facts"></p>
+            <p id="trace"></p>
+            <p id="budget"></p>
+          </article>
+        </section>
+        <aside>
+          <header>
+            <h2>Behavior tree</h2>
+            <button id="save">Save JSON</button>
+          </header>
+          <p>
+            Numbers show visit order. Select a node to change its rule or find
+            its next visit.
+          </p>
+          <div id="graph"></div>
+          <div id="edit">
+            <label
+              >Node <strong id="selected"></strong>
+              <select id="rule"></select
+            ></label>
+            <nav>
+              <button id="apply">Apply</button
+              ><button id="visit">Next visit</button
+              ><button id="reset">Reset</button>
+            </nav>
+            <p role="status" id="message"></p>
+          </div>
+        </aside>
+      </div>
+    </main>
+    <script type="module" src="preview.js"></script>
+  </body>
+</html>

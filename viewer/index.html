@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self' blob:; img-src 'self' blob:; base-uri 'none'; object-src 'none'"
+    />
+    <title>Model inspector · LumenPlay</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <span>LUMENPLAY / MODEL INSPECTOR</span>
+      <h1>Loading</h1>
+    </header>
+    <canvas
+      aria-label="3D model. Drag or use the arrow keys to rotate."
+      tabindex="0"
+    ></canvas>
+    <footer>
+      <p role="status">Preparing materials…</p>
+      <div>
+        <label
+          >Motion
+          <select id="motion">
+            <option value="">Rest pose</option>
+          </select></label
+        >
+        <label
+          >Detail
+          <select id="detail">
+            <option value="near">Near</option>
+            <option value="far">Far</option>
+          </select></label
+        >
+        <label
+          >Shadows
+          <select id="shadow">
+            <option value="1024">High</option>
+            <option value="512">Low</option>
+            <option value="0">Off</option>
+          </select></label
+        >
+        <label
+          >Camera<select id="camera">
+            <option value="orbit">Perspective</option>
+            <option value="flat">Orthographic</option>
+          </select></label
+        >
+        <button type="button" id="reset">Reset view</button>
+      </div>
+    </footer>
+    <script type="module" src="viewer.js"></script>
+  </body>
+</html>

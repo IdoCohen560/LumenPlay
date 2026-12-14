@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>LumenPlay</title>
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="studio/player.js"></script>
+  </head>
+  <body class="player">
+    <section>
+      <div class="screen">
+        <canvas width="960" height="540" aria-label="Animated scene"></canvas>
+      </div>
+      <div id="caption" aria-live="polite"></div>
+      <div id="choices"></div>
+      <div class="bar">
+        <button hidden id="voice" aria-pressed="false">Enable voice</button>
+        <button id="play">Play</button
+        ><input
+          aria-label="Playhead"
+          id="time"
+          type="range"
+          step="any"
+          min="0"
+          value="0"
+        /><output id="clock"></output>
+      </div>
+      <div id="voiceState" role="status"></div>
+    </section>
+  </body>
+</html>

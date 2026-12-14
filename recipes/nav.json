@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "rows": [
+    "#################",
+    "#.......#.......#",
+    "#.......+.......#",
+    "#.......#.......#",
+    "#..##...#...##..#",
+    "#.......#.......#",
+    "#.......+.......#",
+    "#.......#.......#",
+    "#################"
+  ],
+  "start": [2, 2],
+  "sight": 6,
+  "hearing": 12,
+  "memory": 12,
+  "tree": {
+    "root": "root",
+    "nodes": [
+      {
+        "id": "root",
+        "op": "select",
+        "key": "-",
+        "children": ["see", "listen", "home", "wait"]
+      },
+      {
+        "id": "see",
+        "op": "sequence",
+        "key": "-",
+        "children": ["visible", "pursue"]
+      },
+      {
+        "id": "visible",
+        "op": "when",
+        "key": "visible",
+        "children": []
+      },
+      {
+        "id": "pursue",
+        "op": "action",
+        "key": "pursue",
+        "children": []
+      },
+      {
+        "id": "listen",
+        "op": "sequence",
+        "key": "-",
+        "children": ["remembered", "investigate"]
+      },
+      {
+        "id": "remembered",
+        "op": "when",
+        "key": "remembered",
+        "children": []
+      },
+      {
+        "id": "investigate",
+        "op": "action",
+        "key": "investigate",
+        "children": []
+      },
+      {
+        "id": "home",
+        "op": "sequence",
+        "key": "-",
+        "children": ["away", "return"]
+      },
+      {
+        "id": "away",
+        "op": "when",
+        "key": "away",
+        "children": []
+      },
+      {
+        "id": "return",
+        "op": "action",
+        "key": "return",
+        "children": []
+      },
+      {
+        "id": "wait",
+        "op": "action",
+        "key": "wait",
+        "children": []
+      }
+    ]
+  },
+  "nodeBudget": 16,
+  "searchBudget": 128,
+  "frames": [
+    {
+      "target": [14, 4],
+      "sounds": [[12, 2]],
+      "obstacles": [[8, 6]]
+    },
+    {
+      "target": [14, 4],
+      "sounds": [],
+      "obstacles": [[8, 6]]
+    },
+    {
+      "target": [14, 4],
+      "sounds": [],
+      "obstacles": [[8, 2]]
+    },
+    {
+      "target": [14, 4],
+      "sounds": [],
+      "obstacles": [[8, 2]]
+    },
+    {
+      "target": [6, 2],
+      "sounds": [],
+      "obstacles": [[8, 2]]
+    },
+    {
+      "target": [6, 2],
+      "sounds": [],
+      "obstacles": [[8, 2]]
+    },
+    {
+      "target": [6, 2],
+      "sounds": [],
+      "obstacles": [[8, 2]]
+    },
+    {
+      "target": [6, 2],
+      "sounds": [],
+      "obstacles": [[8, 2]]
+    },
+    {
+      "target": [14, 4],
+      "sounds": [[11, 6]],
+      "obstacles": [[8, 2]]
+    },
+    {
+      "target": [14, 4],
+      "sounds": [],
+      "obstacles": [[8, 2]]
+    },
+    {
+      "target": [14, 4],
+      "sounds": [],
+      "obstacles": [[8, 2]]
+    },
+    {
+      "target": [14, 4],
+      "sounds": [],
+      "obstacles": [[8, 2]]
+    },
+    {
+      "target": [14, 4],
+      "sounds": [],
+      "obstacles": [[8, 2]]
+    },
+    {
+      "target": [14, 4],
+      "sounds": [],
+      "obstacles": [[8, 6]]
+    },
+    {
+      "target": [14, 4],
+      "sounds": [],
+      "obstacles": [[8, 6]]
+    },
+    {
+      "target": [14, 4],
+      "sounds": [],
+      "obstacles": [[8, 6]]
+    },
+    {
+      "target": [14, 4],
+      "sounds": [],
+      "obstacles": [[8, 6]]
+    },
+    {
+      "target": [14, 4],
+      "sounds": [],
+      "obstacles": [[8, 6]]
+    },
+    {
+      "target": [14, 4],
+      "sounds": [],
+      "obstacles": [[8, 6]]
+    },
+    {
+      "target": [14, 4],
+      "sounds": [],
+      "obstacles": [[8, 6]]
+    },
+    {
+      "target": [14, 4],
+      "sounds": [],
+      "obstacles": []
+    },
+    {
+      "target": [14, 4],
+      "sounds": [],
+      "obstacles": []
+    },
+    {
+      "target": [2, 1],
+      "sounds": [],
+      "obstacles": []
+    },
+    {
+      "target": [2, 1],
+      "sounds": [],
+      "obstacles": []
+    },
+    {
+      "target": [2, 1],
+      "sounds": [],
+      "obstacles": []
+    },
+    {
+      "target": [2, 1],
+      "sounds": [],
+      "obstacles": []
+    },
+    {
+      "target": [2, 1],
+      "sounds": [],
+      "obstacles": []
+    },
+    {
+      "target": [2, 1],
+      "sounds": [],
+      "obstacles": []
+    },
+    {
+      "target": [2, 1],
+      "sounds": [],
+      "obstacles": []
+    },
+    {
+      "target": [2, 1],
+      "sounds": [],
+      "obstacles": []
+    },
+    {
+      "target": [2, 1],
+      "sounds": [],
+      "obstacles": []
+    },
+    {
+      "target": [2, 1],
+      "sounds": [],
+      "obstacles": []
+    }
+  ]
+}

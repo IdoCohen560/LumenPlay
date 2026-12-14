@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en" data-revision="REVISION" data-length="LENGTH">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none';script-src 'self';style-src 'self';connect-src 'self' blob:;img-src 'self' blob:;base-uri 'none';object-src 'none'"
+    />
+    <title>Forest courier</title>
+    <link rel="stylesheet" href="./RUNTIME/style.css" />
+  </head>
+  <body>
+    <canvas aria-label="Delivery island" tabindex="-1"></canvas>
+    <header>
+      <div class="stamp"><i>✦</i> <span>NIGHT MAIL</span></div>
+      <nav>
+        <button id="view">View</button
+        ><button id="mute" aria-pressed="false">Sound on</button
+        ><button id="pause" hidden>Pause</button>
+      </nav>
+    </header>
+    <main id="intro">
+      <div class="eyebrow">A MOONLIT DELIVERY</div>
+      <h1></h1>
+      <p>
+        Carry a little starlight to the forest. Light every lantern and gather
+        golden fireflies on the way home.
+      </p>
+      <button id="begin" class="primary" aria-live="polite" disabled>
+        Preparing island…
+      </button>
+    </main>
+    <section id="choice" hidden>
+      <h2>Choose your route</h2>
+      <p id="line"></p>
+      <button id="continue" hidden></button>
+      <small id="save-status" role="status" hidden></small>
+      <div>
+        <button id="forward" class="primary"></button>
+        <button id="reverse"></button>
+      </div>
+    </section>
+    <div id="play" hidden>
+      <aside>
+        <strong><span id="count">0</span> / <span id="total"></span></strong
+        ><span id="objective" role="status"></span
+        ><span id="bonus" aria-label="Fireflies"></span>
+      </aside>
+      <div id="points"></div>
+      <div id="prompt" role="status" hidden></div>
+      <div id="tips">
+        Tap the island or a lantern to move · Arrow keys to walk · Shift to run
+      </div>
+    </div>
+    <section id="won" hidden>
+      <div class="eyebrow">ROUTE COMPLETE</div>
+      <h2>Lights delivered</h2>
+      <p id="summary"></p>
+      <button class="primary" id="again">Play again</button>
+    </section>
+    <section id="paused" hidden>
+      <h2>Mail on hold</h2>
+      <small id="pause-status" role="status" hidden></small>
+      <button class="primary" id="resume">Resume</button>
+      <details id="controls">
+        <summary>Controls</summary>
+        <p>
+          Choose a primary and alternate key. Assigned keys swap places. Changes
+          last until reload.
+        </p>
+        <div id="bindings"></div>
+        <label
+          ><input type="checkbox" id="pad" /> Gamepad · stick or D-pad to walk,
+          bottom button to run</label
+        >
+        <button type="button" id="reset-controls">Reset controls</button>
+        <div id="binding-status" role="status"></div>
+      </details>
+    </section>
+    <div id="notice" role="alert" hidden></div>
+    <script type="module" src="./RUNTIME/boot.js"></script>
+  </body>
+</html>

@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 1,
+  "id": "grove",
+  "license": "MIT",
+  "seed": 328,
+  "units": "meters",
+  "materials": [
+    {
+      "id": "moss",
+      "color": "#72a862",
+      "roughness": 0.7,
+      "metallic": 0
+    },
+    {
+      "id": "rock",
+      "color": "#626575",
+      "roughness": 0.7,
+      "metallic": 0
+    },
+    {
+      "id": "bark",
+      "color": "#824c3e",
+      "roughness": 0.7,
+      "metallic": 0
+    },
+    {
+      "id": "pine",
+      "color": "#186357",
+      "roughness": 0.7,
+      "metallic": 0
+    },
+    {
+      "id": "mint",
+      "color": "#388971",
+      "roughness": 0.7,
+      "metallic": 0
+    },
+    {
+      "id": "path",
+      "color": "#f5cb89",
+      "roughness": 0.7,
+      "metallic": 0
+    }
+  ],
+  "joints": [],
+  "parts": [
+    {
+      "shape": "cylinder",
+      "center": [0, -0.26, 0],
+      "size": [10, 0.48, 10],
+      "material": "rock",
+      "joint": "-",
+      "detail": "both"
+    },
+    {
+      "shape": "cylinder",
+      "center": [0, -0.05, 0],
+      "size": [10.1, 0.1, 10.1],
+      "material": "moss",
+      "joint": "-",
+      "detail": "both"
+    },
+    {
+      "shape": "cylinder",
+      "center": [-2.4, 0.68, -1],
+      "size": [0.442, 1.36, 0.442],
+      "material": "bark",
+      "joint": "-",
+      "detail": "both"
+    },
+    {
+      "shape": "cone",
+      "center": [-2.4, 1.7, -1],
+      "size": [2.006, 1.9040000000000001, 2.006],
+      "material": "pine",
+      "joint": "-",
+      "detail": "both"
+    },
+    {
+      "shape": "cone",
+      "center": [-2.4, 2.448, -1],
+      "size": [1.53, 1.9040000000000001, 1.53],
+      "material": "mint",
+      "joint": "-",
+      "detail": "both"
+    },
+    {
+      "shape": "cylinder",
+      "center": [2.6, 0.48, -0.4],
+      "size": [0.312, 0.96, 0.312],
+      "material": "bark",
+      "joint": "-",
+      "detail": "both"
+    },
+    {
+      "shape": "cone",
+      "center": [2.6, 1.2, -0.4],
+      "size": [1.416, 1.344, 1.416],
+      "material": "pine",
+      "joint": "-",
+      "detail": "both"
+    },
+    {
+      "shape": "cone",
+      "center": [2.6, 1.728, -0.4],
+      "size": [1.08, 1.344, 1.08],
+      "material": "mint",
+      "joint": "-",
+      "detail": "both"
+    },
+    {
+      "shape": "cylinder",
+      "center": [1.2, 0.7200000000000001, -3],
+      "size": [0.468, 1.4400000000000002, 0.468],
+      "material": "bark",
+      "joint": "-",
+      "detail": "both"
+    },
+    {
+      "shape": "cone",
+      "center": [1.2, 1.8, -3],
+      "size": [2.124, 2.0160000000000005, 2.124],
+      "material": "pine",
+      "joint": "-",
+      "detail": "both"
+    },
+    {
+      "shape": "cone",
+      "center": [1.2, 2.592, -3],
+      "size": [1.62, 2.0160000000000005, 1.62],
+      "material": "mint",
+      "joint": "-",
+      "detail": "both"
+    },
+    {
+      "shape": "cylinder",
+      "center": [-1, 0.54, -3.2],
+      "size": [0.35100000000000003, 1.08, 0.35100000000000003],
+      "material": "bark",
+      "joint": "-",
+      "detail": "both"
+    },
+    {
+      "shape": "cone",
+      "center": [-1, 1.35, -3.2],
+      "size": [1.593, 1.5120000000000002, 1.593],
+      "material": "pine",
+      "joint": "-",
+      "detail": "both"
+    },
+    {
+      "shape": "cone",
+      "center": [-1, 1.944, -3.2],
+      "size": [1.215, 1.5120000000000002, 1.215],
+      "material": "mint",
+      "joint": "-",
+      "detail": "both"
+    },
+    {
+      "shape": "cylinder",
+      "center": [-3.4, 0.36000000000000004, 1.4],
+      "size": [0.234, 0.7200000000000001, 0.234],
+      "material": "bark",
+      "joint": "-",
+      "detail": "both"
+    },
+    {
+      "shape": "cone",
+      "center": [-3.4, 0.9, 1.4],
+      "size": [1.062, 1.0080000000000002, 1.062],
+      "material": "pine",
+      "joint": "-",
+      "detail": "both"
+    },
+    {
+      "shape": "cone",
+      "center": [-3.4, 1.296, 1.4],
+      "size": [0.81, 1.0080000000000002, 0.81],
+      "material": "mint",
+      "joint": "-",
+      "detail": "both"
+    },
+    {
+      "shape": "cylinder",
+      "center": [-0.16, 0.01, 0.21],
+      "size": [1, 0.04, 0.6],
+      "material": "path",
+      "joint": "-",
+      "detail": "both"
+    },
+    {
+      "shape": "cylinder",
+      "center": [-0.05, 0.01, 0.9199999999999999],
+      "size": [1, 0.04, 0.6],
+      "material": "path",
+      "joint": "-",
+      "detail": "both"
+    },
+    {
+      "shape": "cylinder",
+      "center": [0.06, 0.01, 1.63],
+      "size": [1, 0.04, 0.6],
+      "material": "path",
+      "joint": "-",
+      "detail": "both"
+    },
+    {
+      "shape": "cylinder",
+      "center": [0.17, 0.01, 2.34],
+      "size": [1, 0.04, 0.6],
+      "material": "path",
+      "joint": "-",
+      "detail": "both"
+    },
+    {
+      "shape": "cylinder",
+      "center": [0.28, 0.01, 3.05],
+      "size": [1, 0.04, 0.6],
+      "material": "path",
+      "joint": "-",
+      "detail": "both"
+    },
+    {
+      "shape": "cylinder",
+      "center": [0.39, 0.01, 3.76],
+      "size": [1, 0.04, 0.6],
+      "material": "path",
+      "joint": "-",
+      "detail": "both"
+    },
+    {
+      "shape": "sphere",
+      "center": [-1.7, 0.08, 1.3],
+      "size": [0.59, 0.48, 0.45],
+      "material": "rock",
+      "joint": "-",
+      "detail": "near"
+    },
+    {
+      "shape": "sphere",
+      "center": [2.1, 0.08, 1.5],
+      "size": [0.59, 0.48, 0.45],
+      "material": "rock",
+      "joint": "-",
+      "detail": "near"
+    },
+    {
+      "shape": "sphere",
+      "center": [-2.1, 0.08, 1.1],
+      "size": [0.59, 0.48, 0.45],
+      "material": "rock",
+      "joint": "-",
+      "detail": "near"
+    },
+    {
+      "shape": "sphere",
+      "center": [1.8, 0.08, 1.8],
+      "size": [0.59, 0.48, 0.45],
+      "material": "rock",
+      "joint": "-",
+      "detail": "near"
+    }
+  ],
+  "clips": [],
+  "collisions": [
+    {
+      "center": [0, -0.25, 0],
+      "size": [7, 0.5, 7]
+    },
+    {
+      "center": [-2.4, 0.68, -1],
+      "size": [0.442, 1.36, 0.442]
+    },
+    {
+      "center": [2.6, 0.48, -0.4],
+      "size": [0.312, 0.96, 0.312]
+    },
+    {
+      "center": [1.2, 0.7200000000000001, -3],
+      "size": [0.468, 1.4400000000000002, 0.468]
+    },
+    {
+      "center": [-1, 0.54, -3.2],
+      "size": [0.35100000000000003, 1.08, 0.35100000000000003]
+    },
+    {
+      "center": [-3.4, 0.36000000000000004, 1.4],
+      "size": [0.234, 0.7200000000000001, 0.234]
+    }
+  ]
+}

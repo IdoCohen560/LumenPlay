@@ -1,0 +1,130 @@
+body {
+  background: #101f2a;
+  color: #cce3e7;
+  font: 16px system-ui;
+  margin: 0;
+}
+main {
+  width: min(94vw, 880px);
+  margin: 3vh auto;
+}
+header,
+nav {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+h1 {
+  font-size: 1.65rem;
+}
+canvas {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+}
+input {
+  flex: 1;
+  accent-color: #83f1c9;
+  min-width: 6rem;
+}
+button {
+  font: inherit;
+  background: #c0f5de;
+  color: #15272b;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.45;
+}
+output,
+article {
+  font: 15px/1.5 monospace;
+}
+nav {
+  margin-top: 0.9rem;
+}
+#legend,
+h2 {
+  color: #7ef1cc;
+}
+b {
+  color: #f9bc76;
+}
+span {
+  color: #caa1fa;
+}
+em {
+  color: #ff8273;
+  font-style: normal;
+}
+article {
+  padding: 0.9rem 1.35rem;
+  background: #203746;
+  border-radius: 12px;
+  overflow-wrap: anywhere;
+}
+p,
+h2 {
+  margin: 0.6rem 0;
+}
+main {
+  width: min(94vw, 1380px);
+}
+.panels {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(350px, 1fr);
+  gap: 20px;
+}
+aside {
+  padding: 16px;
+  background: #203746;
+  border-radius: 12px;
+  font-size: 14px;
+}
+#graph {
+  overflow: auto;
+  max-height: 60vh;
+  margin: 18px 0;
+}
+#graph div {
+  border-left: 1px solid #557382;
+  padding-left: 15px;
+}
+#graph button {
+  font: 14px monospace;
+  white-space: pre;
+  background: #142635;
+  color: #91aab9;
+  margin: 3px 0;
+  border: 1px solid transparent;
+}
+#graph [data-order] {
+  background: #284d5a;
+  color: #aff3df;
+}
+#graph .chosen {
+  background: #80e7cb;
+  color: #112330;
+}
+#graph [aria-pressed="true"] {
+  border-color: #ffd388;
+}
+select {
+  background: #142635;
+  color: #fff;
+  padding: 7px;
+  border-radius: 6px;
+}
+@media (max-width: 950px) {
+  .panels {
+    display: block;
+  }
+  aside {
+    margin-top: 16px;
+  }
+}
